@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Customer_Name,Food_Item,Quantity,Unit_Price,Sub_Total,Discount,GST,Total_Amount,Payment_Method,Order_Status
+100001,2026-06-13,Sneha,Veg Fried Rice,3,180,540,0,27.0,567.0,Cash,Completed
+100002,2026-07-08,Sneha,Ice Cream,1,90,90,20,4.5,74.5,UPI,Completed
+100003,2026-01-08,Rahul,Parotta,2,25,50,20,2.5,32.5,Card,Completed
+100004,2026-05-24,Vijay,Ice Cream,4,90,360,0,18.0,378.0,UPI,Cancelled
+100005,2026-03-13,Arun,Idli,4,30,120,0,6.0,126.0,UPI,Completed
+100006,2026-02-25,Kavin,Meals,1,150,150,10,7.5,147.5,Cash,Completed
+100007,2026-03-30,Swathi,Chicken 65,1,190,190,30,9.5,169.5,UPI,Cancelled
+100008,2026-02-01,Akash,Mutton Biryani,5,320,1600,0,80.0,1680.0,Card,Cancelled
+100009,2026-04-03,Ramesh,Parotta,1,25,25,0,1.25,26.25,Card,Completed
+100010,2026-07-17,Anitha,Mutton Biryani,2,320,640,50,32.0,622.0,Cash,Pending
+100011,2026-03-13,Harish,Coffee,2,40,80,0,4.0,84.0,UPI,Completed
+100012,2026-06-21,Sanjay,Mutton Biryani,5,320,1600,30,80.0,1650.0,Cash,Cancelled
+100013,2026-07-06,Meena,Idli,4,30,120,10,6.0,116.0,UPI,Cancelled
+100014,2026-02-26,Kavin,Chicken Biryani,2,250,500,50,25.0,475.0,Cash,Completed
+100015,2026-04-13,Sanjay,Mutton Biryani,2,320,640,20,32.0,652.0,Card,Completed
+100016,2026-02-24,Keerthi,Tea,4,20,80,0,4.0,84.0,UPI,Completed
+100017,2026-03-05,Pooja,Ice Cream,3,90,270,30,13.5,253.5,Card,Pending
+100018,2026-05-30,Akash,Coffee,2,40,80,0,4.0,84.0,Card,Pending
+100019,2026-01-24,Priya,Meals,2,150,300,30,15.0,285.0,Cash,Pending
+100020,2026-06-02,Rahul,Tea,4,20,80,20,4.0,64.0,UPI,Cancelled
+100021,2026-03-06,Pooja,Veg Fried Rice,1,180,180,30,9.0,159.0,Card,Completed
+100022,2026-07-16,Kavin,Meals,3,150,450,10,22.5,462.5,Cash,Pending
+100023,2026-01-01,Sanjay,Falooda,2,120,240,20,12.0,232.0,Cash,Completed
+100024,2026-06-13,Lokesh,Chapati,2,40,80,0,4.0,84.0,UPI,Completed
+100025,2026-05-19,Lokesh,Veg Fried Rice,5,180,900,0,45.0,945.0,UPI,Completed
+100026,2026-01-29,Nisha,Gobi Manchurian,2,170,340,0,17.0,357.0,Cash,Cancelled
+100027,2026-01-21,Rahul,Fried Chicken,1,280,280,50,14.0,244.0,Card,Completed
+100028,2026-02-02,Keerthi,Ice Cream,2,90,180,0,9.0,189.0,Card,Cancelled
+100029,2026-04-19,Vijay,Ice Cream,2,90,180,30,9.0,159.0,UPI,Pending
+100030,2026-06-21,Nisha,Burger,5,180,900,10,45.0,935.0,Cash,Completed
+100031,2026-02-27,Rahul,Noodles,1,140,140,20,7.0,127.0,Card,Completed
+100032,2026-05-31,Meena,Veg Fried Rice,1,180,180,30,9.0,159.0,Card,Completed
+100033,2026-02-28,Rahul,Chicken Biryani,3,250,750,0,37.5,787.5,Card,Completed
+100034,2026-03-13,Keerthi,Parotta,5,25,125,0,6.25,131.25,Card,Cancelled
+100035,2026-05-28,Keerthi,Paneer Butter Masala,4,220,880,50,44.0,874.0,UPI,Completed
+100036,2026-01-25,Sneha,Pizza,3,350,1050,10,52.5,1092.5,UPI,Pending
+100037,2026-07-06,Priya,Meals,1,150,150,10,7.5,147.5,Card,Completed
+100038,2026-07-24,Sneha,Paneer Butter Masala,2,220,440,0,22.0,462.0,Card,Pending
+100039,2026-02-05,Deepa,Idli,3,30,90,10,4.5,84.5,Cash,Completed
+100040,2026-04-24,Pooja,Meals,1,150,150,30,7.5,127.5,Card,Completed
+100041,2026-01-24,Meena,Idli,4,30,120,10,6.0,116.0,UPI,Completed
+100042,2026-04-13,Priya,Idli,4,30,120,0,6.0,126.0,UPI,Completed
+100043,2026-07-20,Harish,Gobi Manchurian,4,170,680,30,34.0,684.0,Card,Cancelled
+100044,2026-06-19,Keerthi,Masala Dosa,2,80,160,0,8.0,168.0,Cash,Completed
+100045,2026-05-29,Pooja,Chicken Biryani,3,250,750,0,37.5,787.5,Cash,Cancelled
+100046,2026-05-03,Lokesh,Falooda,2,120,240,0,12.0,252.0,Card,Completed
+100047,2026-02-17,Rahul,Chapati,1,40,40,30,2.0,12.0,Cash,Pending
+100048,2026-01-31,Ramesh,Paneer Butter Masala,5,220,1100,20,55.0,1135.0,Cash,Cancelled
+100049,2026-01-21,Deepa,Fresh Juice,5,110,550,20,27.5,557.5,UPI,Completed
+100050,2026-02-22,Kavin,Paneer Butter Masala,3,220,660,10,33.0,683.0,Cash,Completed
+100051,2026-04-28,Kavin,Mutton Biryani,1,320,320,10,16.0,326.0,Card,Cancelled
+100052,2026-01-26,Rahul,Ice Cream,2,90,180,20,9.0,169.0,UPI,Completed
+100053,2026-03-31,Rahul,Paneer Butter Masala,3,220,660,0,33.0,693.0,Cash,Pending
+100054,2026-05-20,Anitha,Chapati,5,40,200,0,10.0,210.0,Card,Cancelled
+100055,2026-03-18,Sneha,Masala Dosa,3,80,240,0,12.0,252.0,Cash,Cancelled
+100056,2026-02-09,Sanjay,Gobi Manchurian,5,170,850,0,42.5,892.5,Card,Completed
+100057,2026-02-22,Sanjay,Falooda,4,120,480,0,24.0,504.0,Cash,Completed
+100058,2026-06-12,Deepa,Chicken 65,1,190,190,0,9.5,199.5,UPI,Completed
+100059,2026-06-13,Sanjay,Idli,4,30,120,20,6.0,106.0,Card,Pending
+100060,2026-05-24,Arun,Meals,1,150,150,30,7.5,127.5,Cash,Cancelled
+100061,2026-01-10,Nisha,Fresh Juice,5,110,550,0,27.5,577.5,UPI,Completed
+100062,2026-01-11,Anitha,Coffee,1,40,40,0,2.0,42.0,Cash,Completed
+100063,2026-06-20,Sneha,Coffee,5,40,200,50,10.0,160.0,UPI,Cancelled
+100064,2026-07-11,Karthik,Paneer Butter Masala,2,220,440,50,22.0,412.0,Cash,Pending
+100065,2026-01-07,Divya,Noodles,4,140,560,50,28.0,538.0,Card,Completed
+100066,2026-03-10,Divya,Meals,4,150,600,50,30.0,580.0,Cash,Pending
+100067,2026-02-26,Vijay,Burger,3,180,540,0,27.0,567.0,Cash,Completed
+100068,2026-01-07,Vijay,Tea,3,20,60,0,3.0,63.0,Cash,Completed
+100069,2026-03-31,Lokesh,Tea,5,20,100,0,5.0,105.0,Cash,Completed
+100070,2026-03-08,Divya,Fresh Juice,3,110,330,0,16.5,346.5,Cash,Cancelled
+100071,2026-04-22,Nisha,Noodles,4,140,560,20,28.0,568.0,Card,Completed
+100072,2026-04-09,Ramesh,Parotta,3,25,75,0,3.75,78.75,Card,Pending
+100073,2026-01-01,Lokesh,Ice Cream,2,90,180,0,9.0,189.0,UPI,Completed
+100074,2026-06-20,Kavin,Chapati,3,40,120,30,6.0,96.0,Cash,Completed
+100075,2026-05-10,Anitha,Pizza,3,350,1050,10,52.5,1092.5,Card,Completed
+100076,2026-05-22,Karthik,Parotta,4,25,100,30,5.0,75.0,UPI,Completed
+100077,2026-06-07,Ramesh,Gobi Manchurian,4,170,680,20,34.0,694.0,Cash,Completed
+100078,2026-03-15,Vijay,Pizza,5,350,1750,20,87.5,1817.5,Card,Completed
+100079,2026-04-30,Harish,Burger,2,180,360,20,18.0,358.0,UPI,Completed
+100080,2026-06-18,Rahul,Gobi Manchurian,5,170,850,30,42.5,862.5,Card,Cancelled
+100081,2026-03-27,Rahul,Paneer Butter Masala,3,220,660,0,33.0,693.0,Cash,Completed
+100082,2026-01-07,Priya,Paneer Butter Masala,4,220,880,20,44.0,904.0,Cash,Pending
+100083,2026-04-17,Ramesh,Parotta,4,25,100,10,5.0,95.0,UPI,Completed
+100084,2026-02-07,Arun,Meals,4,150,600,0,30.0,630.0,Cash,Cancelled
+100085,2026-04-29,Priya,Ice Cream,2,90,180,50,9.0,139.0,Cash,Pending
+100086,2026-02-04,Harish,Falooda,5,120,600,20,30.0,610.0,UPI,Pending
+100087,2026-06-06,Lokesh,Pizza,5,350,1750,10,87.5,1827.5,Cash,Pending
+100088,2026-04-26,Sanjay,Paneer Butter Masala,3,220,660,50,33.0,643.0,Card,Pending
+100089,2026-06-10,Meena,Chicken 65,4,190,760,0,38.0,798.0,Card,Completed
+100090,2026-03-02,Sanjay,Noodles,3,140,420,20,21.0,421.0,Cash,Completed
+100091,2026-02-08,Meena,Tea,2,20,40,30,2.0,12.0,Cash,Completed
+100092,2026-04-17,Deepa,Noodles,5,140,700,10,35.0,725.0,UPI,Completed
+100093,2026-02-22,Deepa,Tea,5,20,100,30,5.0,75.0,Cash,Cancelled
+100094,2026-04-08,Keerthi,Veg Fried Rice,3,180,540,0,27.0,567.0,UPI,Pending
+100095,2026-05-18,Pooja,Chapati,2,40,80,10,4.0,74.0,Cash,Completed
+100096,2026-04-22,Keerthi,Veg Fried Rice,4,180,720,0,36.0,756.0,Card,Pending
+100097,2026-07-05,Divya,Burger,2,180,360,20,18.0,358.0,Card,Completed
+100098,2026-04-11,Ramesh,Fresh Juice,1,110,110,0,5.5,115.5,Card,Pending
+100099,2026-02-04,Harish,Idli,1,30,30,0,1.5,31.5,UPI,Completed
+100100,2026-02-24,Harish,Noodles,3,140,420,50,21.0,391.0,UPI,Completed
+100101,2026-07-12,Deepa,Chicken 65,1,190,190,10,9.5,189.5,Cash,Cancelled
+100102,2026-01-14,Nisha,Paneer Butter Masala,1,220,220,50,11.0,181.0,Card,Completed
+100103,2026-07-13,Arun,Paneer Butter Masala,2,220,440,50,22.0,412.0,Cash,Cancelled
+100104,2026-02-09,Meena,Masala Dosa,4,80,320,30,16.0,306.0,Cash,Cancelled
+100105,2026-02-25,Harish,Chicken 65,3,190,570,0,28.5,598.5,Card,Cancelled
+100106,2026-07-11,Sneha,Idli,3,30,90,0,4.5,94.5,Card,Completed
+100107,2026-03-21,Ramesh,Tea,4,20,80,30,4.0,54.0,Cash,Completed
+100108,2026-06-01,Meena,Meals,3,150,450,50,22.5,422.5,Card,Cancelled
+100109,2026-07-26,Sneha,Fresh Juice,1,110,110,0,5.5,115.5,Card,Pending
+100110,2026-06-19,Nisha,Mutton Biryani,5,320,1600,30,80.0,1650.0,UPI,Completed
+100111,2026-04-18,Keerthi,Meals,4,150,600,0,30.0,630.0,Card,Pending
+100112,2026-07-01,Karthik,Pizza,2,350,700,30,35.0,705.0,Card,Completed
+100113,2026-06-07,Pooja,Fried Chicken,4,280,1120,10,56.0,1166.0,Card,Cancelled
+100114,2026-03-10,Kavin,Paneer Butter Masala,1,220,220,0,11.0,231.0,UPI,Completed
+100115,2026-07-12,Harish,Fresh Juice,5,110,550,30,27.5,547.5,UPI,Completed
+100116,2026-01-08,Keerthi,Noodles,2,140,280,10,14.0,284.0,Cash,Completed
+100117,2026-07-24,Sanjay,Noodles,3,140,420,20,21.0,421.0,Card,Completed
+100118,2026-05-23,Arun,Falooda,2,120,240,0,12.0,252.0,Cash,Pending
+100119,2026-05-06,Pooja,Paneer Butter Masala,4,220,880,30,44.0,894.0,Card,Pending
+100120,2026-04-25,Arun,Mutton Biryani,3,320,960,0,48.0,1008.0,UPI,Completed
+100121,2026-03-20,Ramesh,Coffee,4,40,160,20,8.0,148.0,Card,Completed
+100122,2026-04-19,Pooja,Noodles,3,140,420,30,21.0,411.0,UPI,Completed
+100123,2026-03-20,Sanjay,Paneer Butter Masala,1,220,220,30,11.0,201.0,Cash,Completed
+100124,2026-01-31,Pooja,Idli,2,30,60,0,3.0,63.0,Card,Pending
+100125,2026-03-12,Ramesh,Falooda,5,120,600,0,30.0,630.0,Cash,Completed
+100126,2026-03-17,Meena,Coffee,2,40,80,0,4.0,84.0,Cash,Cancelled
+100127,2026-02-02,Sanjay,Chicken Biryani,1,250,250,20,12.5,242.5,UPI,Completed
+100128,2026-06-13,Keerthi,Meals,1,150,150,20,7.5,137.5,UPI,Pending
+100129,2026-05-03,Harish,Noodles,2,140,280,0,14.0,294.0,UPI,Pending
+100130,2026-01-30,Rahul,Tea,4,20,80,0,4.0,84.0,Card,Completed
+100131,2026-02-08,Karthik,Fresh Juice,3,110,330,0,16.5,346.5,Cash,Completed
+100132,2026-05-23,Deepa,Chapati,5,40,200,50,10.0,160.0,Card,Completed
+100133,2026-07-18,Lokesh,Tea,4,20,80,10,4.0,74.0,UPI,Cancelled
+100134,2026-04-20,Anitha,Fresh Juice,5,110,550,0,27.5,577.5,Card,Completed
+100135,2026-07-15,Vijay,Parotta,3,25,75,30,3.75,48.75,Cash,Completed
+100136,2026-03-03,Divya,Ice Cream,1,90,90,0,4.5,94.5,Cash,Pending
+100137,2026-04-26,Swathi,Fried Chicken,3,280,840,0,42.0,882.0,Cash,Completed
+100138,2026-06-30,Anitha,Burger,1,180,180,30,9.0,159.0,Cash,Completed
+100139,2026-07-21,Ramesh,Parotta,4,25,100,0,5.0,105.0,Card,Completed
+100140,2026-06-15,Karthik,Chicken 65,2,190,380,0,19.0,399.0,Cash,Completed
+100141,2026-07-22,Anitha,Chapati,5,40,200,0,10.0,210.0,UPI,Completed
+100142,2026-04-30,Anitha,Tea,3,20,60,20,3.0,43.0,Card,Pending
+100143,2026-04-23,Rahul,Chapati,1,40,40,10,2.0,32.0,Card,Completed
+100144,2026-06-04,Sanjay,Veg Fried Rice,1,180,180,0,9.0,189.0,Card,Cancelled
+100145,2026-05-31,Arun,Chicken 65,5,190,950,0,47.5,997.5,Cash,Pending
+100146,2026-05-13,Harish,Chicken 65,2,190,380,20,19.0,379.0,UPI,Pending
+100147,2026-01-24,Keerthi,Coffee,4,40,160,0,8.0,168.0,UPI,Completed
+100148,2026-02-11,Kavin,Pizza,4,350,1400,0,70.0,1470.0,Card,Pending
+100149,2026-07-28,Pooja,Chicken Biryani,4,250,1000,0,50.0,1050.0,UPI,Completed
+100150,2026-03-24,Sneha,Tea,5,20,100,50,5.0,55.0,Cash,Cancelled
+100151,2026-04-29,Deepa,Chicken Biryani,2,250,500,20,25.0,505.0,UPI,Cancelled
+100152,2026-07-13,Keerthi,Burger,1,180,180,0,9.0,189.0,UPI,Cancelled
+100153,2026-02-03,Anitha,Burger,4,180,720,0,36.0,756.0,Cash,Cancelled
+100154,2026-07-24,Meena,Idli,3,30,90,20,4.5,74.5,Cash,Cancelled
+100155,2026-04-15,Rahul,Paneer Butter Masala,1,220,220,10,11.0,221.0,Cash,Completed
+100156,2026-05-08,Anitha,Falooda,3,120,360,10,18.0,368.0,UPI,Pending
+100157,2026-03-04,Harish,Ice Cream,2,90,180,10,9.0,179.0,Cash,Cancelled
+100158,2026-05-11,Karthik,Mutton Biryani,3,320,960,50,48.0,958.0,UPI,Completed
+100159,2026-07-21,Lokesh,Chicken 65,1,190,190,0,9.5,199.5,Card,Completed
+100160,2026-05-31,Ramesh,Fried Chicken,2,280,560,10,28.0,578.0,Card,Pending
+100161,2026-03-30,Kavin,Ice Cream,5,90,450,10,22.5,462.5,UPI,Completed
+100162,2026-02-18,Meena,Fresh Juice,4,110,440,0,22.0,462.0,UPI,Completed
+100163,2026-03-23,Keerthi,Tea,4,20,80,30,4.0,54.0,Card,Completed
+100164,2026-05-07,Priya,Masala Dosa,5,80,400,20,20.0,400.0,UPI,Completed
+100165,2026-04-23,Sneha,Falooda,4,120,480,0,24.0,504.0,Card,Completed
+100166,2026-04-15,Karthik,Mutton Biryani,4,320,1280,50,64.0,1294.0,UPI,Completed
+100167,2026-06-09,Akash,Mutton Biryani,3,320,960,50,48.0,958.0,Card,Cancelled
+100168,2026-04-08,Kavin,Fried Chicken,5,280,1400,0,70.0,1470.0,Card,Completed
+100169,2026-03-02,Anitha,Paneer Butter Masala,1,220,220,10,11.0,221.0,Cash,Completed
+100170,2026-04-24,Divya,Gobi Manchurian,1,170,170,0,8.5,178.5,UPI,Completed
+100171,2026-03-17,Nisha,Coffee,4,40,160,0,8.0,168.0,Cash,Cancelled
+100172,2026-04-16,Ramesh,Idli,2,30,60,0,3.0,63.0,Cash,Cancelled
+100173,2026-04-08,Swathi,Paneer Butter Masala,4,220,880,20,44.0,904.0,Cash,Completed
+100174,2026-04-29,Sanjay,Burger,3,180,540,30,27.0,537.0,Cash,Pending
+100175,2026-03-15,Pooja,Idli,1,30,30,10,1.5,21.5,UPI,Cancelled
+100176,2026-03-18,Deepa,Chicken 65,4,190,760,50,38.0,748.0,UPI,Completed
+100177,2026-04-09,Keerthi,Meals,2,150,300,10,15.0,305.0,Card,Completed
+100178,2026-05-28,Anitha,Gobi Manchurian,1,170,170,50,8.5,128.5,Card,Pending
+100179,2026-03-12,Arun,Fresh Juice,1,110,110,20,5.5,95.5,Card,Pending
+100180,2026-03-15,Meena,Chapati,3,40,120,0,6.0,126.0,Card,Completed
+100181,2026-06-08,Sanjay,Masala Dosa,1,80,80,30,4.0,54.0,Card,Completed
+100182,2026-03-21,Harish,Chicken Biryani,5,250,1250,0,62.5,1312.5,Card,Completed
+100183,2026-01-24,Anitha,Noodles,4,140,560,0,28.0,588.0,Cash,Completed
+100184,2026-07-21,Pooja,Coffee,5,40,200,20,10.0,190.0,UPI,Completed
+100185,2026-03-07,Keerthi,Gobi Manchurian,3,170,510,50,25.5,485.5,Cash,Pending
+100186,2026-01-20,Karthik,Paneer Butter Masala,4,220,880,50,44.0,874.0,Card,Completed
+100187,2026-01-24,Akash,Veg Fried Rice,3,180,540,20,27.0,547.0,Cash,Pending
+100188,2026-04-05,Sanjay,Fresh Juice,4,110,440,50,22.0,412.0,Card,Completed
+100189,2026-01-28,Meena,Fried Chicken,1,280,280,20,14.0,274.0,Card,Completed
+100190,2026-06-06,Meena,Mutton Biryani,4,320,1280,30,64.0,1314.0,UPI,Pending
+100191,2026-01-30,Karthik,Chicken Biryani,1,250,250,0,12.5,262.5,UPI,Completed
+100192,2026-01-25,Meena,Ice Cream,2,90,180,10,9.0,179.0,UPI,Completed
+100193,2026-06-21,Pooja,Pizza,5,350,1750,30,87.5,1807.5,Card,Completed
+100194,2026-04-17,Sneha,Fried Chicken,5,280,1400,10,70.0,1460.0,UPI,Completed
+100195,2026-06-26,Nisha,Parotta,4,25,100,10,5.0,95.0,Cash,Completed
+100196,2026-01-26,Nisha,Ice Cream,3,90,270,0,13.5,283.5,UPI,Completed
+100197,2026-02-18,Sneha,Burger,1,180,180,30,9.0,159.0,Cash,Cancelled
+100198,2026-01-06,Priya,Noodles,2,140,280,0,14.0,294.0,Card,Completed
+100199,2026-01-18,Pooja,Parotta,5,25,125,0,6.25,131.25,Cash,Completed
+100200,2026-07-18,Karthik,Chapati,1,40,40,0,2.0,42.0,Cash,Completed
+100201,2026-05-19,Sanjay,Idli,1,30,30,30,1.5,1.5,Cash,Completed
+100202,2026-01-04,Nisha,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Cash,Completed
+100203,2026-03-09,Priya,Masala Dosa,4,80,320,20,16.0,316.0,Cash,Completed
+100204,2026-05-02,Harish,Coffee,5,40,200,20,10.0,190.0,Cash,Pending
+100205,2026-05-09,Meena,Chapati,1,40,40,30,2.0,12.0,Card,Cancelled
+100206,2026-03-19,Harish,Veg Fried Rice,1,180,180,10,9.0,179.0,UPI,Pending
+100207,2026-06-25,Sneha,Fried Chicken,4,280,1120,0,56.0,1176.0,Cash,Completed
+100208,2026-06-05,Karthik,Mutton Biryani,2,320,640,0,32.0,672.0,Card,Cancelled
+100209,2026-05-21,Kavin,Tea,5,20,100,20,5.0,85.0,UPI,Pending
+100210,2026-05-10,Swathi,Pizza,1,350,350,50,17.5,317.5,Card,Completed
+100211,2026-06-17,Pooja,Parotta,4,25,100,10,5.0,95.0,Cash,Pending
+100212,2026-03-28,Harish,Tea,4,20,80,30,4.0,54.0,Cash,Completed
+100213,2026-04-20,Kavin,Chicken 65,3,190,570,0,28.5,598.5,Card,Pending
+100214,2026-01-18,Rahul,Mutton Biryani,1,320,320,10,16.0,326.0,Cash,Completed
+100215,2026-07-27,Karthik,Ice Cream,1,90,90,20,4.5,74.5,Card,Cancelled
+100216,2026-03-26,Sneha,Pizza,3,350,1050,50,52.5,1052.5,Card,Pending
+100217,2026-07-04,Priya,Gobi Manchurian,5,170,850,0,42.5,892.5,UPI,Completed
+100218,2026-05-28,Lokesh,Parotta,2,25,50,30,2.5,22.5,UPI,Completed
+100219,2026-01-28,Nisha,Ice Cream,3,90,270,0,13.5,283.5,UPI,Cancelled
+100220,2026-02-27,Deepa,Ice Cream,5,90,450,20,22.5,452.5,Card,Cancelled
+100221,2026-01-07,Swathi,Chicken 65,1,190,190,0,9.5,199.5,UPI,Completed
+100222,2026-03-28,Nisha,Veg Fried Rice,2,180,360,50,18.0,328.0,Cash,Cancelled
+100223,2026-06-18,Akash,Mutton Biryani,2,320,640,30,32.0,642.0,Card,Completed
+100224,2026-01-24,Lokesh,Parotta,4,25,100,10,5.0,95.0,UPI,Completed
+100225,2026-02-10,Nisha,Gobi Manchurian,3,170,510,50,25.5,485.5,Card,Cancelled
+100226,2026-01-22,Priya,Masala Dosa,2,80,160,50,8.0,118.0,Card,Completed
+100227,2026-06-22,Rahul,Chicken 65,4,190,760,30,38.0,768.0,UPI,Pending
+100228,2026-06-05,Harish,Pizza,3,350,1050,0,52.5,1102.5,Card,Completed
+100229,2026-03-30,Deepa,Meals,3,150,450,30,22.5,442.5,Card,Cancelled
+100230,2026-05-05,Lokesh,Gobi Manchurian,1,170,170,0,8.5,178.5,UPI,Cancelled
+100231,2026-01-15,Arun,Parotta,3,25,75,0,3.75,78.75,Cash,Completed
+100232,2026-03-16,Kavin,Meals,1,150,150,10,7.5,147.5,Card,Pending
+100233,2026-02-14,Karthik,Tea,5,20,100,30,5.0,75.0,Cash,Cancelled
+100234,2026-05-24,Nisha,Mutton Biryani,4,320,1280,50,64.0,1294.0,Card,Completed
+100235,2026-04-22,Arun,Burger,1,180,180,50,9.0,139.0,UPI,Cancelled
+100236,2026-04-20,Ramesh,Tea,4,20,80,0,4.0,84.0,Cash,Pending
+100237,2026-01-06,Kavin,Idli,5,30,150,10,7.5,147.5,Card,Completed
+100238,2026-01-23,Deepa,Meals,2,150,300,10,15.0,305.0,Card,Pending
+100239,2026-05-15,Rahul,Tea,3,20,60,30,3.0,33.0,UPI,Completed
+100240,2026-03-27,Divya,Mutton Biryani,5,320,1600,30,80.0,1650.0,Cash,Cancelled
+100241,2026-05-11,Vijay,Coffee,3,40,120,30,6.0,96.0,Card,Completed
+100242,2026-03-02,Sneha,Masala Dosa,3,80,240,0,12.0,252.0,Cash,Cancelled
+100243,2026-02-09,Rahul,Idli,4,30,120,10,6.0,116.0,Card,Cancelled
+100244,2026-04-25,Ramesh,Chapati,3,40,120,50,6.0,76.0,Card,Completed
+100245,2026-02-08,Harish,Mutton Biryani,4,320,1280,10,64.0,1334.0,Card,Completed
+100246,2026-07-23,Sanjay,Fresh Juice,1,110,110,0,5.5,115.5,Card,Completed
+100247,2026-03-21,Harish,Burger,1,180,180,0,9.0,189.0,UPI,Completed
+100248,2026-01-20,Rahul,Chapati,5,40,200,20,10.0,190.0,UPI,Pending
+100249,2026-05-29,Pooja,Chicken Biryani,4,250,1000,50,50.0,1000.0,Card,Completed
+100250,2026-03-24,Swathi,Fried Chicken,5,280,1400,0,70.0,1470.0,Cash,Pending
+100251,2026-01-27,Kavin,Mutton Biryani,5,320,1600,30,80.0,1650.0,Cash,Completed
+100252,2026-03-05,Harish,Burger,5,180,900,20,45.0,925.0,Card,Completed
+100253,2026-04-04,Nisha,Gobi Manchurian,4,170,680,10,34.0,704.0,UPI,Cancelled
+100254,2026-01-14,Kavin,Mutton Biryani,3,320,960,0,48.0,1008.0,Card,Pending
+100255,2026-03-14,Sanjay,Chapati,2,40,80,0,4.0,84.0,Cash,Cancelled
+100256,2026-06-19,Karthik,Coffee,3,40,120,30,6.0,96.0,Card,Pending
+100257,2026-02-03,Swathi,Mutton Biryani,3,320,960,20,48.0,988.0,UPI,Completed
+100258,2026-07-28,Karthik,Falooda,1,120,120,30,6.0,96.0,Card,Pending
+100259,2026-05-11,Nisha,Veg Fried Rice,3,180,540,0,27.0,567.0,Cash,Completed
+100260,2026-03-29,Keerthi,Parotta,2,25,50,0,2.5,52.5,Cash,Completed
+100261,2026-03-17,Sneha,Falooda,5,120,600,50,30.0,580.0,Card,Cancelled
+100262,2026-01-10,Kavin,Chapati,2,40,80,20,4.0,64.0,UPI,Completed
+100263,2026-02-11,Divya,Chapati,2,40,80,30,4.0,54.0,UPI,Completed
+100264,2026-04-16,Nisha,Paneer Butter Masala,4,220,880,20,44.0,904.0,UPI,Pending
+100265,2026-03-01,Pooja,Paneer Butter Masala,3,220,660,50,33.0,643.0,UPI,Completed
+100266,2026-04-05,Ramesh,Burger,4,180,720,50,36.0,706.0,UPI,Pending
+100267,2026-05-09,Lokesh,Pizza,2,350,700,50,35.0,685.0,Cash,Cancelled
+100268,2026-02-05,Sanjay,Chicken Biryani,4,250,1000,50,50.0,1000.0,UPI,Cancelled
+100269,2026-01-27,Lokesh,Meals,3,150,450,0,22.5,472.5,Cash,Completed
+100270,2026-04-26,Lokesh,Masala Dosa,4,80,320,0,16.0,336.0,Cash,Pending
+100271,2026-03-31,Arun,Pizza,1,350,350,10,17.5,357.5,Card,Completed
+100272,2026-03-02,Akash,Mutton Biryani,3,320,960,0,48.0,1008.0,Cash,Completed
+100273,2026-01-26,Kavin,Masala Dosa,2,80,160,0,8.0,168.0,UPI,Pending
+100274,2026-06-28,Karthik,Fried Chicken,4,280,1120,20,56.0,1156.0,Cash,Completed
+100275,2026-01-05,Sanjay,Parotta,2,25,50,20,2.5,32.5,Card,Cancelled
+100276,2026-05-16,Deepa,Meals,3,150,450,0,22.5,472.5,UPI,Completed
+100277,2026-01-13,Meena,Pizza,5,350,1750,10,87.5,1827.5,Cash,Completed
+100278,2026-05-08,Swathi,Ice Cream,1,90,90,30,4.5,64.5,Card,Cancelled
+100279,2026-03-03,Karthik,Gobi Manchurian,4,170,680,0,34.0,714.0,Card,Completed
+100280,2026-03-03,Ramesh,Pizza,2,350,700,30,35.0,705.0,Card,Completed
+100281,2026-05-15,Nisha,Mutton Biryani,5,320,1600,20,80.0,1660.0,Card,Cancelled
+100282,2026-05-22,Arun,Tea,4,20,80,0,4.0,84.0,Card,Pending
+100283,2026-04-06,Sanjay,Veg Fried Rice,3,180,540,50,27.0,517.0,Cash,Completed
+100284,2026-03-03,Sneha,Fresh Juice,3,110,330,0,16.5,346.5,Cash,Completed
+100285,2026-05-20,Kavin,Idli,4,30,120,30,6.0,96.0,UPI,Completed
+100286,2026-07-27,Karthik,Mutton Biryani,4,320,1280,0,64.0,1344.0,UPI,Completed
+100287,2026-01-12,Vijay,Chicken Biryani,3,250,750,0,37.5,787.5,Card,Pending
+100288,2026-07-28,Pooja,Fried Chicken,3,280,840,0,42.0,882.0,Card,Completed
+100289,2026-03-15,Nisha,Chicken Biryani,3,250,750,0,37.5,787.5,Cash,Completed
+100290,2026-04-22,Akash,Burger,4,180,720,0,36.0,756.0,Cash,Pending
+100291,2026-06-27,Keerthi,Coffee,5,40,200,0,10.0,210.0,Cash,Pending
+100292,2026-01-21,Deepa,Chapati,2,40,80,20,4.0,64.0,UPI,Completed
+100293,2026-01-27,Rahul,Noodles,3,140,420,0,21.0,441.0,UPI,Cancelled
+100294,2026-07-03,Deepa,Idli,4,30,120,0,6.0,126.0,UPI,Completed
+100295,2026-07-06,Nisha,Chapati,4,40,160,0,8.0,168.0,Card,Completed
+100296,2026-01-20,Akash,Coffee,5,40,200,50,10.0,160.0,Card,Completed
+100297,2026-01-08,Karthik,Chapati,4,40,160,0,8.0,168.0,Cash,Completed
+100298,2026-03-02,Nisha,Coffee,4,40,160,20,8.0,148.0,Cash,Cancelled
+100299,2026-02-09,Harish,Coffee,3,40,120,10,6.0,116.0,Cash,Cancelled
+100300,2026-02-05,Lokesh,Coffee,4,40,160,0,8.0,168.0,Card,Completed
+100301,2026-03-05,Sneha,Veg Fried Rice,2,180,360,10,18.0,368.0,Card,Pending
+100302,2026-05-24,Sneha,Chicken 65,3,190,570,30,28.5,568.5,UPI,Completed
+100303,2026-06-06,Anitha,Fried Chicken,2,280,560,0,28.0,588.0,Cash,Completed
+100304,2026-04-26,Divya,Burger,1,180,180,50,9.0,139.0,Card,Completed
+100305,2026-06-20,Nisha,Mutton Biryani,5,320,1600,20,80.0,1660.0,UPI,Completed
+100306,2026-02-10,Divya,Coffee,5,40,200,0,10.0,210.0,Cash,Completed
+100307,2026-07-22,Karthik,Paneer Butter Masala,4,220,880,0,44.0,924.0,UPI,Cancelled
+100308,2026-05-27,Nisha,Burger,5,180,900,0,45.0,945.0,Card,Completed
+100309,2026-01-17,Anitha,Tea,4,20,80,20,4.0,64.0,UPI,Pending
+100310,2026-07-30,Ramesh,Mutton Biryani,2,320,640,0,32.0,672.0,Card,Completed
+100311,2026-04-26,Harish,Falooda,3,120,360,0,18.0,378.0,Card,Cancelled
+100312,2026-02-16,Karthik,Pizza,5,350,1750,50,87.5,1787.5,Cash,Completed
+100313,2026-05-13,Karthik,Gobi Manchurian,2,170,340,0,17.0,357.0,UPI,Completed
+100314,2026-03-30,Lokesh,Gobi Manchurian,1,170,170,0,8.5,178.5,Cash,Cancelled
+100315,2026-03-12,Karthik,Gobi Manchurian,5,170,850,20,42.5,872.5,Cash,Cancelled
+100316,2026-06-14,Divya,Fresh Juice,5,110,550,0,27.5,577.5,Cash,Cancelled
+100317,2026-07-04,Swathi,Noodles,5,140,700,0,35.0,735.0,Cash,Completed
+100318,2026-01-12,Ramesh,Chicken 65,2,190,380,50,19.0,349.0,Card,Pending
+100319,2026-06-08,Arun,Fried Chicken,5,280,1400,0,70.0,1470.0,Card,Completed
+100320,2026-05-04,Meena,Tea,3,20,60,10,3.0,53.0,Cash,Completed
+100321,2026-02-10,Harish,Pizza,4,350,1400,10,70.0,1460.0,Cash,Completed
+100322,2026-06-05,Karthik,Noodles,3,140,420,30,21.0,411.0,UPI,Pending
+100323,2026-02-03,Nisha,Falooda,5,120,600,0,30.0,630.0,UPI,Completed
+100324,2026-04-30,Sneha,Chicken 65,4,190,760,0,38.0,798.0,Cash,Completed
+100325,2026-01-13,Anitha,Tea,5,20,100,10,5.0,95.0,Cash,Completed
+100326,2026-07-28,Kavin,Fresh Juice,3,110,330,0,16.5,346.5,Cash,Pending
+100327,2026-05-12,Harish,Fried Chicken,3,280,840,10,42.0,872.0,Cash,Completed
+100328,2026-04-11,Lokesh,Burger,2,180,360,0,18.0,378.0,Card,Completed
+100329,2026-01-13,Priya,Gobi Manchurian,4,170,680,20,34.0,694.0,Card,Pending
+100330,2026-03-15,Pooja,Veg Fried Rice,1,180,180,10,9.0,179.0,Cash,Completed
+100331,2026-07-06,Nisha,Tea,3,20,60,0,3.0,63.0,UPI,Completed
+100332,2026-05-26,Pooja,Parotta,3,25,75,20,3.75,58.75,UPI,Completed
+100333,2026-04-09,Lokesh,Burger,5,180,900,0,45.0,945.0,Card,Cancelled
+100334,2026-01-31,Karthik,Meals,4,150,600,0,30.0,630.0,UPI,Cancelled
+100335,2026-04-04,Karthik,Parotta,5,25,125,20,6.25,111.25,UPI,Cancelled
+100336,2026-01-11,Priya,Chicken Biryani,2,250,500,30,25.0,495.0,UPI,Pending
+100337,2026-05-13,Harish,Masala Dosa,5,80,400,20,20.0,400.0,Cash,Completed
+100338,2026-06-06,Kavin,Idli,4,30,120,20,6.0,106.0,Card,Completed
+100339,2026-06-01,Kavin,Falooda,5,120,600,20,30.0,610.0,UPI,Cancelled
+100340,2026-03-18,Keerthi,Veg Fried Rice,3,180,540,0,27.0,567.0,Card,Completed
+100341,2026-04-17,Ramesh,Gobi Manchurian,1,170,170,20,8.5,158.5,UPI,Completed
+100342,2026-06-17,Ramesh,Fresh Juice,2,110,220,30,11.0,201.0,Cash,Cancelled
+100343,2026-05-03,Divya,Falooda,5,120,600,50,30.0,580.0,UPI,Completed
+100344,2026-07-30,Meena,Chicken Biryani,5,250,1250,30,62.5,1282.5,Cash,Completed
+100345,2026-01-05,Harish,Noodles,4,140,560,0,28.0,588.0,UPI,Completed
+100346,2026-04-16,Lokesh,Chapati,4,40,160,50,8.0,118.0,Card,Completed
+100347,2026-06-30,Karthik,Falooda,2,120,240,20,12.0,232.0,UPI,Pending
+100348,2026-05-15,Akash,Noodles,2,140,280,10,14.0,284.0,Card,Completed
+100349,2026-05-20,Nisha,Chicken 65,5,190,950,10,47.5,987.5,Cash,Completed
+100350,2026-03-13,Pooja,Gobi Manchurian,2,170,340,0,17.0,357.0,UPI,Completed
+100351,2026-06-26,Keerthi,Noodles,4,140,560,0,28.0,588.0,Card,Completed
+100352,2026-03-15,Sneha,Fresh Juice,5,110,550,10,27.5,567.5,UPI,Completed
+100353,2026-07-17,Karthik,Gobi Manchurian,1,170,170,0,8.5,178.5,Card,Completed
+100354,2026-03-30,Harish,Chicken 65,4,190,760,0,38.0,798.0,Cash,Cancelled
+100355,2026-03-11,Pooja,Chicken 65,2,190,380,0,19.0,399.0,Card,Cancelled
+100356,2026-03-03,Meena,Chicken Biryani,5,250,1250,0,62.5,1312.5,Card,Completed
+100357,2026-01-14,Sneha,Pizza,3,350,1050,30,52.5,1072.5,UPI,Completed
+100358,2026-06-24,Karthik,Veg Fried Rice,5,180,900,0,45.0,945.0,UPI,Pending
+100359,2026-05-03,Vijay,Gobi Manchurian,3,170,510,0,25.5,535.5,Card,Completed
+100360,2026-07-16,Rahul,Fresh Juice,2,110,220,20,11.0,211.0,Card,Completed
+100361,2026-02-14,Deepa,Idli,1,30,30,50,1.5,-18.5,UPI,Pending
+100362,2026-02-17,Anitha,Chicken Biryani,1,250,250,0,12.5,262.5,Card,Cancelled
+100363,2026-01-28,Kavin,Gobi Manchurian,4,170,680,30,34.0,684.0,Card,Cancelled
+100364,2026-05-07,Karthik,Falooda,4,120,480,0,24.0,504.0,Cash,Completed
+100365,2026-03-26,Divya,Burger,3,180,540,30,27.0,537.0,Cash,Completed
+100366,2026-07-08,Kavin,Gobi Manchurian,5,170,850,30,42.5,862.5,Cash,Completed
+100367,2026-06-06,Akash,Pizza,5,350,1750,0,87.5,1837.5,Cash,Pending
+100368,2026-06-21,Sneha,Idli,2,30,60,10,3.0,53.0,UPI,Completed
+100369,2026-01-02,Sanjay,Tea,2,20,40,10,2.0,32.0,UPI,Completed
+100370,2026-03-19,Ramesh,Fresh Juice,1,110,110,0,5.5,115.5,Card,Completed
+100371,2026-06-27,Meena,Chicken Biryani,1,250,250,10,12.5,252.5,UPI,Completed
+100372,2026-04-14,Lokesh,Gobi Manchurian,1,170,170,30,8.5,148.5,UPI,Completed
+100373,2026-06-07,Meena,Paneer Butter Masala,2,220,440,10,22.0,452.0,Cash,Pending
+100374,2026-07-11,Swathi,Coffee,4,40,160,30,8.0,138.0,Card,Pending
+100375,2026-07-13,Pooja,Parotta,2,25,50,30,2.5,22.5,Card,Completed
+100376,2026-05-15,Harish,Falooda,3,120,360,0,18.0,378.0,Card,Completed
+100377,2026-01-16,Pooja,Falooda,2,120,240,20,12.0,232.0,Card,Completed
+100378,2026-02-12,Kavin,Falooda,4,120,480,0,24.0,504.0,Card,Completed
+100379,2026-07-03,Ramesh,Fried Chicken,1,280,280,20,14.0,274.0,UPI,Completed
+100380,2026-04-27,Karthik,Falooda,4,120,480,10,24.0,494.0,Card,Completed
+100381,2026-05-24,Harish,Gobi Manchurian,1,170,170,10,8.5,168.5,UPI,Completed
+100382,2026-07-10,Vijay,Fresh Juice,1,110,110,0,5.5,115.5,UPI,Completed
+100383,2026-06-29,Rahul,Ice Cream,1,90,90,0,4.5,94.5,UPI,Completed
+100384,2026-03-15,Deepa,Idli,2,30,60,50,3.0,13.0,Card,Pending
+100385,2026-04-06,Akash,Burger,4,180,720,10,36.0,746.0,Cash,Cancelled
+100386,2026-02-04,Nisha,Meals,2,150,300,20,15.0,295.0,UPI,Cancelled
+100387,2026-02-02,Meena,Veg Fried Rice,1,180,180,0,9.0,189.0,UPI,Cancelled
+100388,2026-04-19,Pooja,Tea,2,20,40,0,2.0,42.0,UPI,Completed
+100389,2026-02-09,Sanjay,Parotta,1,25,25,0,1.25,26.25,Card,Pending
+100390,2026-06-07,Arun,Paneer Butter Masala,2,220,440,0,22.0,462.0,Cash,Cancelled
+100391,2026-01-09,Harish,Chapati,1,40,40,0,2.0,42.0,Card,Completed
+100392,2026-04-13,Harish,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Cash,Completed
+100393,2026-05-09,Anitha,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Card,Cancelled
+100394,2026-07-17,Kavin,Paneer Butter Masala,3,220,660,0,33.0,693.0,Card,Cancelled
+100395,2026-02-26,Deepa,Gobi Manchurian,3,170,510,0,25.5,535.5,Card,Cancelled
+100396,2026-07-08,Divya,Pizza,5,350,1750,10,87.5,1827.5,Cash,Completed
+100397,2026-06-14,Akash,Falooda,3,120,360,30,18.0,348.0,UPI,Pending
+100398,2026-02-08,Anitha,Tea,2,20,40,50,2.0,-8.0,Card,Pending
+100399,2026-03-03,Meena,Gobi Manchurian,2,170,340,50,17.0,307.0,UPI,Completed
+100400,2026-05-24,Deepa,Pizza,5,350,1750,20,87.5,1817.5,Cash,Pending
+100401,2026-03-04,Sanjay,Parotta,3,25,75,30,3.75,48.75,Cash,Pending
+100402,2026-04-05,Rahul,Ice Cream,2,90,180,0,9.0,189.0,UPI,Pending
+100403,2026-06-22,Swathi,Chapati,1,40,40,50,2.0,-8.0,Cash,Completed
+100404,2026-07-25,Ramesh,Ice Cream,2,90,180,10,9.0,179.0,Cash,Completed
+100405,2026-03-19,Arun,Parotta,2,25,50,30,2.5,22.5,Cash,Pending
+100406,2026-03-04,Swathi,Parotta,4,25,100,0,5.0,105.0,Card,Completed
+100407,2026-07-18,Anitha,Tea,4,20,80,20,4.0,64.0,Card,Completed
+100408,2026-03-20,Sanjay,Coffee,5,40,200,10,10.0,200.0,UPI,Completed
+100409,2026-07-25,Keerthi,Noodles,2,140,280,0,14.0,294.0,UPI,Pending
+100410,2026-01-12,Ramesh,Paneer Butter Masala,2,220,440,0,22.0,462.0,UPI,Cancelled
+100411,2026-05-30,Ramesh,Pizza,3,350,1050,0,52.5,1102.5,Cash,Completed
+100412,2026-02-28,Akash,Fresh Juice,2,110,220,10,11.0,221.0,Card,Completed
+100413,2026-03-07,Keerthi,Fried Chicken,4,280,1120,0,56.0,1176.0,Card,Completed
+100414,2026-02-13,Karthik,Ice Cream,4,90,360,0,18.0,378.0,Card,Completed
+100415,2026-05-15,Priya,Mutton Biryani,1,320,320,50,16.0,286.0,Cash,Pending
+100416,2026-02-05,Meena,Mutton Biryani,2,320,640,0,32.0,672.0,Cash,Cancelled
+100417,2026-04-27,Nisha,Chicken Biryani,5,250,1250,30,62.5,1282.5,Card,Cancelled
+100418,2026-05-04,Keerthi,Veg Fried Rice,1,180,180,20,9.0,169.0,Card,Pending
+100419,2026-01-04,Arun,Falooda,3,120,360,20,18.0,358.0,UPI,Completed
+100420,2026-05-09,Deepa,Idli,1,30,30,0,1.5,31.5,Card,Completed
+100421,2026-03-03,Vijay,Chapati,5,40,200,0,10.0,210.0,UPI,Completed
+100422,2026-07-23,Akash,Mutton Biryani,3,320,960,10,48.0,998.0,UPI,Cancelled
+100423,2026-03-04,Meena,Gobi Manchurian,1,170,170,30,8.5,148.5,Card,Completed
+100424,2026-01-24,Akash,Tea,4,20,80,20,4.0,64.0,UPI,Completed
+100425,2026-06-13,Arun,Idli,1,30,30,10,1.5,21.5,UPI,Completed
+100426,2026-05-25,Sneha,Falooda,1,120,120,0,6.0,126.0,Cash,Cancelled
+100427,2026-05-02,Sanjay,Chicken Biryani,1,250,250,30,12.5,232.5,UPI,Cancelled
+100428,2026-05-25,Priya,Idli,3,30,90,0,4.5,94.5,Cash,Cancelled
+100429,2026-02-06,Akash,Mutton Biryani,3,320,960,0,48.0,1008.0,Card,Completed
+100430,2026-05-26,Akash,Ice Cream,3,90,270,10,13.5,273.5,Card,Completed
+100431,2026-07-22,Rahul,Falooda,3,120,360,0,18.0,378.0,Cash,Pending
+100432,2026-03-01,Rahul,Noodles,5,140,700,50,35.0,685.0,Card,Cancelled
+100433,2026-04-12,Kavin,Veg Fried Rice,3,180,540,50,27.0,517.0,UPI,Pending
+100434,2026-02-28,Nisha,Ice Cream,4,90,360,10,18.0,368.0,Cash,Cancelled
+100435,2026-06-19,Akash,Mutton Biryani,5,320,1600,0,80.0,1680.0,Cash,Completed
+100436,2026-01-22,Sanjay,Masala Dosa,4,80,320,30,16.0,306.0,Card,Completed
+100437,2026-07-09,Akash,Noodles,3,140,420,0,21.0,441.0,Cash,Completed
+100438,2026-03-20,Harish,Coffee,3,40,120,0,6.0,126.0,Cash,Completed
+100439,2026-02-17,Deepa,Burger,5,180,900,20,45.0,925.0,Card,Pending
+100440,2026-01-27,Arun,Mutton Biryani,3,320,960,20,48.0,988.0,Cash,Cancelled
+100441,2026-06-03,Kavin,Tea,1,20,20,0,1.0,21.0,UPI,Pending
+100442,2026-07-19,Rahul,Ice Cream,2,90,180,20,9.0,169.0,Card,Completed
+100443,2026-06-25,Akash,Idli,2,30,60,0,3.0,63.0,UPI,Completed
+100444,2026-05-07,Karthik,Mutton Biryani,2,320,640,10,32.0,662.0,UPI,Pending
+100445,2026-03-18,Keerthi,Mutton Biryani,3,320,960,0,48.0,1008.0,Cash,Pending
+100446,2026-06-02,Swathi,Parotta,4,25,100,0,5.0,105.0,Cash,Completed
+100447,2026-01-02,Akash,Noodles,5,140,700,10,35.0,725.0,UPI,Pending
+100448,2026-03-27,Deepa,Chapati,2,40,80,0,4.0,84.0,UPI,Cancelled
+100449,2026-06-27,Vijay,Fried Chicken,3,280,840,0,42.0,882.0,UPI,Completed
+100450,2026-03-16,Keerthi,Fresh Juice,2,110,220,0,11.0,231.0,UPI,Completed
+100451,2026-07-29,Akash,Coffee,1,40,40,20,2.0,22.0,Cash,Cancelled
+100452,2026-05-20,Divya,Ice Cream,1,90,90,30,4.5,64.5,UPI,Completed
+100453,2026-04-23,Anitha,Mutton Biryani,4,320,1280,30,64.0,1314.0,UPI,Completed
+100454,2026-06-12,Anitha,Paneer Butter Masala,3,220,660,30,33.0,663.0,Cash,Pending
+100455,2026-07-22,Akash,Mutton Biryani,4,320,1280,20,64.0,1324.0,UPI,Cancelled
+100456,2026-04-13,Pooja,Falooda,4,120,480,20,24.0,484.0,Cash,Completed
+100457,2026-06-29,Pooja,Chapati,1,40,40,0,2.0,42.0,Cash,Completed
+100458,2026-02-12,Swathi,Chicken Biryani,5,250,1250,30,62.5,1282.5,Card,Pending
+100459,2026-07-12,Kavin,Pizza,1,350,350,0,17.5,367.5,Cash,Completed
+100460,2026-02-26,Lokesh,Falooda,5,120,600,20,30.0,610.0,Card,Cancelled
+100461,2026-02-26,Harish,Coffee,4,40,160,10,8.0,158.0,Card,Cancelled
+100462,2026-06-26,Lokesh,Masala Dosa,3,80,240,0,12.0,252.0,UPI,Completed
+100463,2026-03-17,Deepa,Mutton Biryani,1,320,320,50,16.0,286.0,Card,Completed
+100464,2026-03-31,Anitha,Noodles,4,140,560,50,28.0,538.0,Cash,Cancelled
+100465,2026-05-04,Nisha,Fried Chicken,1,280,280,10,14.0,284.0,Card,Pending
+100466,2026-03-23,Rahul,Gobi Manchurian,1,170,170,50,8.5,128.5,Card,Completed
+100467,2026-01-06,Kavin,Meals,2,150,300,30,15.0,285.0,Cash,Cancelled
+100468,2026-02-14,Pooja,Idli,3,30,90,20,4.5,74.5,UPI,Pending
+100469,2026-03-01,Akash,Idli,2,30,60,30,3.0,33.0,Card,Pending
+100470,2026-04-12,Arun,Chapati,2,40,80,10,4.0,74.0,Card,Pending
+100471,2026-04-10,Arun,Parotta,2,25,50,0,2.5,52.5,Card,Completed
+100472,2026-05-28,Sneha,Ice Cream,2,90,180,0,9.0,189.0,UPI,Completed
+100473,2026-04-28,Sneha,Chicken 65,4,190,760,20,38.0,778.0,Card,Completed
+100474,2026-06-02,Akash,Chapati,4,40,160,20,8.0,148.0,Cash,Completed
+100475,2026-04-01,Harish,Chapati,2,40,80,50,4.0,34.0,Card,Completed
+100476,2026-06-07,Ramesh,Mutton Biryani,2,320,640,0,32.0,672.0,Cash,Completed
+100477,2026-03-20,Sneha,Idli,3,30,90,30,4.5,64.5,Cash,Cancelled
+100478,2026-04-10,Deepa,Chapati,2,40,80,20,4.0,64.0,UPI,Pending
+100479,2026-02-17,Keerthi,Ice Cream,2,90,180,20,9.0,169.0,Cash,Pending
+100480,2026-03-15,Karthik,Idli,3,30,90,50,4.5,44.5,UPI,Cancelled
+100481,2026-01-14,Nisha,Veg Fried Rice,4,180,720,0,36.0,756.0,Cash,Pending
+100482,2026-05-24,Lokesh,Fried Chicken,4,280,1120,30,56.0,1146.0,UPI,Pending
+100483,2026-07-01,Harish,Fried Chicken,2,280,560,0,28.0,588.0,Card,Completed
+100484,2026-07-23,Meena,Gobi Manchurian,1,170,170,0,8.5,178.5,Cash,Cancelled
+100485,2026-03-15,Divya,Burger,5,180,900,30,45.0,915.0,UPI,Cancelled
+100486,2026-05-11,Sneha,Fresh Juice,1,110,110,0,5.5,115.5,Card,Completed
+100487,2026-05-19,Priya,Burger,5,180,900,0,45.0,945.0,UPI,Completed
+100488,2026-07-08,Meena,Gobi Manchurian,1,170,170,10,8.5,168.5,UPI,Completed
+100489,2026-07-29,Rahul,Burger,1,180,180,50,9.0,139.0,Cash,Completed
+100490,2026-07-27,Ramesh,Coffee,5,40,200,30,10.0,180.0,UPI,Completed
+100491,2026-06-07,Karthik,Parotta,2,25,50,50,2.5,2.5,Cash,Cancelled
+100492,2026-03-31,Pooja,Chicken 65,5,190,950,20,47.5,977.5,Cash,Completed
+100493,2026-06-30,Anitha,Gobi Manchurian,5,170,850,0,42.5,892.5,Card,Completed
+100494,2026-02-04,Deepa,Chicken Biryani,3,250,750,50,37.5,737.5,Card,Completed
+100495,2026-06-29,Karthik,Paneer Butter Masala,2,220,440,30,22.0,432.0,UPI,Completed
+100496,2026-07-14,Akash,Fried Chicken,2,280,560,20,28.0,568.0,Card,Completed
+100497,2026-06-10,Deepa,Tea,4,20,80,0,4.0,84.0,Card,Completed
+100498,2026-04-14,Lokesh,Chicken 65,3,190,570,10,28.5,588.5,UPI,Completed
+100499,2026-05-29,Arun,Mutton Biryani,4,320,1280,30,64.0,1314.0,Card,Completed
+100500,2026-01-17,Pooja,Tea,2,20,40,10,2.0,32.0,Cash,Pending
+100501,2026-03-10,Kavin,Gobi Manchurian,3,170,510,20,25.5,515.5,Card,Completed
+100502,2026-05-25,Keerthi,Noodles,1,140,140,0,7.0,147.0,Cash,Pending
+100503,2026-01-05,Sneha,Idli,4,30,120,10,6.0,116.0,Cash,Pending
+100504,2026-02-21,Karthik,Gobi Manchurian,2,170,340,50,17.0,307.0,UPI,Completed
+100505,2026-06-17,Nisha,Chicken 65,1,190,190,0,9.5,199.5,Card,Completed
+100506,2026-01-14,Akash,Gobi Manchurian,2,170,340,10,17.0,347.0,Card,Completed
+100507,2026-06-30,Sneha,Veg Fried Rice,2,180,360,10,18.0,368.0,Cash,Completed
+100508,2026-06-01,Meena,Falooda,4,120,480,0,24.0,504.0,Cash,Completed
+100509,2026-07-29,Sneha,Pizza,2,350,700,10,35.0,725.0,Cash,Completed
+100510,2026-04-09,Rahul,Meals,1,150,150,0,7.5,157.5,UPI,Completed
+100511,2026-02-05,Akash,Masala Dosa,2,80,160,0,8.0,168.0,Card,Cancelled
+100512,2026-01-03,Swathi,Idli,4,30,120,0,6.0,126.0,Card,Completed
+100513,2026-06-10,Karthik,Pizza,5,350,1750,30,87.5,1807.5,UPI,Completed
+100514,2026-01-23,Sneha,Masala Dosa,1,80,80,20,4.0,64.0,Card,Pending
+100515,2026-03-31,Deepa,Noodles,2,140,280,0,14.0,294.0,UPI,Completed
+100516,2026-03-05,Pooja,Chapati,5,40,200,30,10.0,180.0,Card,Completed
+100517,2026-07-19,Arun,Gobi Manchurian,2,170,340,20,17.0,337.0,Card,Cancelled
+100518,2026-02-18,Akash,Gobi Manchurian,1,170,170,50,8.5,128.5,Cash,Pending
+100519,2026-04-09,Sneha,Paneer Butter Masala,4,220,880,30,44.0,894.0,Card,Completed
+100520,2026-05-16,Arun,Coffee,3,40,120,0,6.0,126.0,UPI,Cancelled
+100521,2026-04-18,Nisha,Ice Cream,2,90,180,50,9.0,139.0,UPI,Completed
+100522,2026-01-05,Ramesh,Mutton Biryani,1,320,320,0,16.0,336.0,Cash,Completed
+100523,2026-01-16,Akash,Falooda,3,120,360,30,18.0,348.0,Card,Cancelled
+100524,2026-07-16,Deepa,Pizza,4,350,1400,0,70.0,1470.0,Card,Cancelled
+100525,2026-05-18,Swathi,Masala Dosa,3,80,240,0,12.0,252.0,UPI,Completed
+100526,2026-05-11,Vijay,Masala Dosa,5,80,400,0,20.0,420.0,UPI,Cancelled
+100527,2026-06-12,Rahul,Gobi Manchurian,4,170,680,30,34.0,684.0,Cash,Completed
+100528,2026-03-04,Rahul,Pizza,1,350,350,10,17.5,357.5,Card,Cancelled
+100529,2026-01-15,Anitha,Idli,1,30,30,0,1.5,31.5,Card,Completed
+100530,2026-06-29,Arun,Idli,4,30,120,0,6.0,126.0,Card,Cancelled
+100531,2026-07-20,Sanjay,Idli,3,30,90,0,4.5,94.5,Card,Completed
+100532,2026-07-07,Sneha,Veg Fried Rice,3,180,540,50,27.0,517.0,UPI,Completed
+100533,2026-05-15,Rahul,Chicken 65,5,190,950,30,47.5,967.5,Cash,Pending
+100534,2026-04-27,Lokesh,Coffee,1,40,40,10,2.0,32.0,Card,Completed
+100535,2026-04-05,Divya,Chicken 65,1,190,190,20,9.5,179.5,Card,Completed
+100536,2026-02-28,Lokesh,Veg Fried Rice,1,180,180,50,9.0,139.0,Cash,Completed
+100537,2026-01-12,Keerthi,Coffee,4,40,160,0,8.0,168.0,Cash,Completed
+100538,2026-05-22,Deepa,Paneer Butter Masala,3,220,660,0,33.0,693.0,UPI,Completed
+100539,2026-03-11,Rahul,Fresh Juice,3,110,330,0,16.5,346.5,Card,Completed
+100540,2026-02-15,Meena,Falooda,1,120,120,10,6.0,116.0,Cash,Pending
+100541,2026-03-14,Anitha,Noodles,1,140,140,20,7.0,127.0,UPI,Completed
+100542,2026-04-05,Vijay,Gobi Manchurian,5,170,850,50,42.5,842.5,UPI,Cancelled
+100543,2026-03-04,Harish,Coffee,5,40,200,10,10.0,200.0,Cash,Cancelled
+100544,2026-07-14,Meena,Masala Dosa,1,80,80,10,4.0,74.0,Cash,Completed
+100545,2026-05-19,Nisha,Veg Fried Rice,3,180,540,0,27.0,567.0,Card,Pending
+100546,2026-07-08,Anitha,Meals,2,150,300,20,15.0,295.0,Cash,Pending
+100547,2026-05-06,Priya,Masala Dosa,3,80,240,0,12.0,252.0,Cash,Completed
+100548,2026-05-14,Deepa,Coffee,4,40,160,30,8.0,138.0,Cash,Cancelled
+100549,2026-01-25,Lokesh,Masala Dosa,4,80,320,0,16.0,336.0,Card,Cancelled
+100550,2026-01-16,Deepa,Masala Dosa,2,80,160,0,8.0,168.0,UPI,Completed
+100551,2026-07-25,Akash,Noodles,3,140,420,10,21.0,431.0,UPI,Completed
+100552,2026-01-20,Vijay,Masala Dosa,5,80,400,0,20.0,420.0,Cash,Completed
+100553,2026-02-12,Harish,Burger,3,180,540,10,27.0,557.0,Cash,Cancelled
+100554,2026-04-02,Vijay,Burger,3,180,540,10,27.0,557.0,UPI,Completed
+100555,2026-01-24,Divya,Gobi Manchurian,5,170,850,0,42.5,892.5,Cash,Completed
+100556,2026-02-07,Rahul,Paneer Butter Masala,3,220,660,10,33.0,683.0,Card,Completed
+100557,2026-06-23,Anitha,Chicken 65,2,190,380,0,19.0,399.0,UPI,Pending
+100558,2026-05-23,Pooja,Paneer Butter Masala,1,220,220,10,11.0,221.0,Cash,Completed
+100559,2026-02-01,Arun,Chicken Biryani,2,250,500,0,25.0,525.0,Cash,Pending
+100560,2026-04-06,Rahul,Fresh Juice,5,110,550,0,27.5,577.5,Cash,Completed
+100561,2026-01-17,Vijay,Burger,2,180,360,0,18.0,378.0,UPI,Completed
+100562,2026-01-11,Harish,Chicken Biryani,2,250,500,20,25.0,505.0,UPI,Pending
+100563,2026-05-08,Arun,Tea,4,20,80,0,4.0,84.0,UPI,Completed
+100564,2026-02-17,Sanjay,Chicken 65,4,190,760,0,38.0,798.0,Cash,Cancelled
+100565,2026-06-08,Swathi,Paneer Butter Masala,3,220,660,10,33.0,683.0,UPI,Cancelled
+100566,2026-05-03,Priya,Mutton Biryani,3,320,960,10,48.0,998.0,Cash,Pending
+100567,2026-02-21,Lokesh,Paneer Butter Masala,5,220,1100,50,55.0,1105.0,Cash,Pending
+100568,2026-07-20,Nisha,Fried Chicken,5,280,1400,50,70.0,1420.0,UPI,Completed
+100569,2026-05-25,Lokesh,Noodles,4,140,560,0,28.0,588.0,Cash,Completed
+100570,2026-03-23,Swathi,Paneer Butter Masala,1,220,220,50,11.0,181.0,UPI,Completed
+100571,2026-07-27,Keerthi,Falooda,3,120,360,50,18.0,328.0,Card,Completed
+100572,2026-02-10,Sneha,Paneer Butter Masala,2,220,440,0,22.0,462.0,Card,Completed
+100573,2026-07-15,Meena,Fresh Juice,4,110,440,0,22.0,462.0,Cash,Completed
+100574,2026-03-02,Ramesh,Noodles,3,140,420,20,21.0,421.0,Cash,Completed
+100575,2026-05-26,Ramesh,Masala Dosa,5,80,400,0,20.0,420.0,UPI,Cancelled
+100576,2026-03-21,Divya,Fried Chicken,1,280,280,0,14.0,294.0,Cash,Completed
+100577,2026-06-04,Meena,Veg Fried Rice,5,180,900,10,45.0,935.0,Cash,Completed
+100578,2026-06-07,Vijay,Masala Dosa,3,80,240,30,12.0,222.0,Cash,Completed
+100579,2026-01-16,Arun,Masala Dosa,5,80,400,30,20.0,390.0,Cash,Completed
+100580,2026-05-15,Nisha,Mutton Biryani,3,320,960,30,48.0,978.0,Card,Pending
+100581,2026-05-31,Sneha,Noodles,3,140,420,0,21.0,441.0,Cash,Completed
+100582,2026-07-07,Deepa,Fried Chicken,3,280,840,0,42.0,882.0,Card,Cancelled
+100583,2026-06-27,Swathi,Coffee,2,40,80,30,4.0,54.0,Card,Completed
+100584,2026-04-07,Anitha,Gobi Manchurian,2,170,340,0,17.0,357.0,Card,Completed
+100585,2026-06-29,Ramesh,Tea,5,20,100,0,5.0,105.0,Cash,Cancelled
+100586,2026-03-23,Swathi,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,UPI,Completed
+100587,2026-03-26,Rahul,Paneer Butter Masala,3,220,660,0,33.0,693.0,Cash,Completed
+100588,2026-07-30,Kavin,Burger,1,180,180,0,9.0,189.0,Cash,Completed
+100589,2026-06-27,Rahul,Coffee,3,40,120,50,6.0,76.0,Cash,Completed
+100590,2026-01-13,Akash,Burger,4,180,720,0,36.0,756.0,UPI,Pending
+100591,2026-04-07,Nisha,Ice Cream,4,90,360,0,18.0,378.0,UPI,Cancelled
+100592,2026-06-16,Meena,Idli,4,30,120,0,6.0,126.0,Cash,Completed
+100593,2026-01-06,Kavin,Chicken 65,1,190,190,0,9.5,199.5,UPI,Completed
+100594,2026-04-07,Divya,Mutton Biryani,5,320,1600,0,80.0,1680.0,UPI,Cancelled
+100595,2026-06-07,Keerthi,Veg Fried Rice,4,180,720,30,36.0,726.0,Cash,Cancelled
+100596,2026-04-22,Divya,Chicken Biryani,1,250,250,0,12.5,262.5,Cash,Completed
+100597,2026-04-15,Pooja,Ice Cream,3,90,270,30,13.5,253.5,UPI,Completed
+100598,2026-03-02,Sneha,Chicken Biryani,4,250,1000,20,50.0,1030.0,Card,Pending
+100599,2026-02-09,Priya,Coffee,1,40,40,10,2.0,32.0,Cash,Completed
+100600,2026-07-30,Swathi,Fried Chicken,2,280,560,0,28.0,588.0,Cash,Completed
+100601,2026-02-13,Anitha,Mutton Biryani,4,320,1280,50,64.0,1294.0,Cash,Completed
+100602,2026-07-20,Akash,Fried Chicken,4,280,1120,30,56.0,1146.0,UPI,Completed
+100603,2026-06-14,Pooja,Tea,2,20,40,0,2.0,42.0,UPI,Completed
+100604,2026-02-17,Harish,Chicken Biryani,3,250,750,10,37.5,777.5,UPI,Completed
+100605,2026-02-27,Sanjay,Fresh Juice,1,110,110,0,5.5,115.5,Card,Completed
+100606,2026-01-22,Nisha,Ice Cream,4,90,360,50,18.0,328.0,Card,Completed
+100607,2026-05-22,Priya,Tea,5,20,100,10,5.0,95.0,Card,Pending
+100608,2026-05-27,Meena,Fried Chicken,3,280,840,0,42.0,882.0,UPI,Completed
+100609,2026-05-09,Ramesh,Falooda,5,120,600,30,30.0,600.0,Card,Completed
+100610,2026-01-31,Harish,Idli,2,30,60,0,3.0,63.0,Cash,Completed
+100611,2026-01-11,Deepa,Mutton Biryani,4,320,1280,0,64.0,1344.0,Card,Completed
+100612,2026-06-02,Sanjay,Noodles,1,140,140,0,7.0,147.0,UPI,Cancelled
+100613,2026-04-12,Pooja,Noodles,3,140,420,20,21.0,421.0,UPI,Completed
+100614,2026-07-21,Swathi,Fresh Juice,5,110,550,50,27.5,527.5,UPI,Completed
+100615,2026-04-17,Karthik,Masala Dosa,5,80,400,20,20.0,400.0,Card,Completed
+100616,2026-01-28,Ramesh,Meals,3,150,450,50,22.5,422.5,Card,Completed
+100617,2026-04-16,Sanjay,Tea,4,20,80,20,4.0,64.0,Card,Pending
+100618,2026-01-10,Divya,Chicken 65,4,190,760,0,38.0,798.0,Card,Cancelled
+100619,2026-06-24,Akash,Chicken Biryani,4,250,1000,0,50.0,1050.0,Card,Completed
+100620,2026-01-13,Keerthi,Chicken 65,3,190,570,0,28.5,598.5,UPI,Completed
+100621,2026-03-21,Sanjay,Fried Chicken,1,280,280,50,14.0,244.0,Cash,Completed
+100622,2026-03-18,Harish,Noodles,3,140,420,30,21.0,411.0,UPI,Cancelled
+100623,2026-06-15,Rahul,Parotta,4,25,100,0,5.0,105.0,UPI,Pending
+100624,2026-07-14,Lokesh,Coffee,1,40,40,20,2.0,22.0,Cash,Completed
+100625,2026-03-21,Lokesh,Tea,2,20,40,50,2.0,-8.0,Card,Cancelled
+100626,2026-01-08,Divya,Parotta,2,25,50,50,2.5,2.5,Cash,Completed
+100627,2026-01-09,Harish,Chicken Biryani,3,250,750,30,37.5,757.5,Cash,Completed
+100628,2026-04-05,Harish,Falooda,4,120,480,30,24.0,474.0,Cash,Completed
+100629,2026-03-03,Nisha,Fried Chicken,5,280,1400,10,70.0,1460.0,Cash,Pending
+100630,2026-05-31,Pooja,Coffee,3,40,120,0,6.0,126.0,UPI,Completed
+100631,2026-03-14,Arun,Tea,1,20,20,0,1.0,21.0,Card,Completed
+100632,2026-02-26,Meena,Parotta,3,25,75,30,3.75,48.75,UPI,Cancelled
+100633,2026-01-06,Arun,Fried Chicken,2,280,560,30,28.0,558.0,Cash,Cancelled
+100634,2026-07-25,Arun,Paneer Butter Masala,3,220,660,20,33.0,673.0,UPI,Completed
+100635,2026-04-19,Akash,Coffee,4,40,160,0,8.0,168.0,Cash,Pending
+100636,2026-03-19,Lokesh,Chapati,4,40,160,20,8.0,148.0,Cash,Completed
+100637,2026-05-11,Nisha,Ice Cream,5,90,450,20,22.5,452.5,UPI,Completed
+100638,2026-06-25,Sneha,Fried Chicken,1,280,280,0,14.0,294.0,UPI,Completed
+100639,2026-03-12,Sanjay,Gobi Manchurian,2,170,340,0,17.0,357.0,Card,Completed
+100640,2026-01-15,Swathi,Tea,3,20,60,30,3.0,33.0,Cash,Completed
+100641,2026-06-17,Keerthi,Gobi Manchurian,3,170,510,10,25.5,525.5,UPI,Pending
+100642,2026-07-08,Priya,Fresh Juice,5,110,550,50,27.5,527.5,Cash,Completed
+100643,2026-07-05,Meena,Ice Cream,4,90,360,30,18.0,348.0,UPI,Cancelled
+100644,2026-03-18,Divya,Ice Cream,2,90,180,0,9.0,189.0,Cash,Pending
+100645,2026-02-02,Sanjay,Ice Cream,2,90,180,30,9.0,159.0,UPI,Completed
+100646,2026-02-26,Nisha,Paneer Butter Masala,3,220,660,10,33.0,683.0,UPI,Completed
+100647,2026-03-08,Ramesh,Gobi Manchurian,4,170,680,50,34.0,664.0,Cash,Pending
+100648,2026-01-14,Ramesh,Fresh Juice,5,110,550,0,27.5,577.5,UPI,Completed
+100649,2026-05-09,Sneha,Tea,5,20,100,0,5.0,105.0,UPI,Completed
+100650,2026-02-08,Karthik,Parotta,3,25,75,10,3.75,68.75,Card,Pending
+100651,2026-02-06,Kavin,Idli,1,30,30,10,1.5,21.5,UPI,Completed
+100652,2026-03-22,Priya,Veg Fried Rice,4,180,720,0,36.0,756.0,Cash,Completed
+100653,2026-05-28,Divya,Fried Chicken,1,280,280,0,14.0,294.0,Card,Pending
+100654,2026-06-12,Deepa,Tea,4,20,80,10,4.0,74.0,UPI,Completed
+100655,2026-01-10,Pooja,Parotta,3,25,75,0,3.75,78.75,UPI,Cancelled
+100656,2026-02-18,Arun,Veg Fried Rice,2,180,360,0,18.0,378.0,Card,Completed
+100657,2026-03-21,Karthik,Meals,4,150,600,20,30.0,610.0,Card,Completed
+100658,2026-02-12,Rahul,Chicken Biryani,3,250,750,0,37.5,787.5,UPI,Cancelled
+100659,2026-06-02,Lokesh,Noodles,4,140,560,30,28.0,558.0,Cash,Completed
+100660,2026-05-06,Nisha,Parotta,2,25,50,50,2.5,2.5,UPI,Completed
+100661,2026-02-28,Meena,Masala Dosa,2,80,160,30,8.0,138.0,Cash,Cancelled
+100662,2026-05-10,Divya,Meals,3,150,450,30,22.5,442.5,Card,Completed
+100663,2026-04-07,Sanjay,Ice Cream,5,90,450,0,22.5,472.5,Card,Completed
+100664,2026-06-19,Sneha,Veg Fried Rice,1,180,180,30,9.0,159.0,Cash,Pending
+100665,2026-04-24,Akash,Meals,5,150,750,0,37.5,787.5,UPI,Completed
+100666,2026-02-22,Arun,Gobi Manchurian,4,170,680,30,34.0,684.0,Cash,Cancelled
+100667,2026-03-11,Swathi,Chapati,2,40,80,10,4.0,74.0,Cash,Cancelled
+100668,2026-07-04,Swathi,Meals,3,150,450,0,22.5,472.5,Cash,Pending
+100669,2026-02-20,Swathi,Parotta,3,25,75,50,3.75,28.75,Card,Completed
+100670,2026-04-02,Deepa,Gobi Manchurian,2,170,340,0,17.0,357.0,Card,Pending
+100671,2026-02-23,Keerthi,Noodles,2,140,280,0,14.0,294.0,Cash,Completed
+100672,2026-01-29,Ramesh,Fried Chicken,2,280,560,0,28.0,588.0,Card,Completed
+100673,2026-07-05,Sneha,Chicken 65,2,190,380,10,19.0,389.0,UPI,Completed
+100674,2026-04-29,Priya,Meals,2,150,300,50,15.0,265.0,Cash,Completed
+100675,2026-04-03,Kavin,Pizza,1,350,350,0,17.5,367.5,Cash,Completed
+100676,2026-02-05,Divya,Noodles,3,140,420,10,21.0,431.0,Card,Completed
+100677,2026-07-07,Rahul,Coffee,3,40,120,0,6.0,126.0,Cash,Pending
+100678,2026-04-13,Harish,Chicken 65,4,190,760,30,38.0,768.0,UPI,Pending
+100679,2026-06-16,Divya,Meals,2,150,300,30,15.0,285.0,Card,Completed
+100680,2026-02-10,Sneha,Pizza,5,350,1750,10,87.5,1827.5,Card,Pending
+100681,2026-02-16,Swathi,Tea,3,20,60,20,3.0,43.0,Cash,Completed
+100682,2026-05-04,Keerthi,Meals,4,150,600,10,30.0,620.0,Cash,Completed
+100683,2026-03-08,Kavin,Veg Fried Rice,5,180,900,50,45.0,895.0,Card,Cancelled
+100684,2026-07-05,Ramesh,Paneer Butter Masala,3,220,660,20,33.0,673.0,Card,Cancelled
+100685,2026-01-25,Deepa,Paneer Butter Masala,4,220,880,0,44.0,924.0,Card,Pending
+100686,2026-02-08,Pooja,Chapati,1,40,40,0,2.0,42.0,Card,Completed
+100687,2026-05-10,Keerthi,Fried Chicken,2,280,560,0,28.0,588.0,UPI,Completed
+100688,2026-03-03,Kavin,Chicken 65,1,190,190,20,9.5,179.5,Cash,Cancelled
+100689,2026-06-14,Akash,Tea,2,20,40,0,2.0,42.0,UPI,Pending
+100690,2026-07-25,Ramesh,Burger,1,180,180,50,9.0,139.0,UPI,Pending
+100691,2026-03-22,Sneha,Fried Chicken,1,280,280,0,14.0,294.0,UPI,Pending
+100692,2026-01-10,Pooja,Ice Cream,1,90,90,50,4.5,44.5,Cash,Cancelled
+100693,2026-06-08,Anitha,Falooda,5,120,600,0,30.0,630.0,Card,Pending
+100694,2026-03-29,Nisha,Chicken Biryani,2,250,500,50,25.0,475.0,UPI,Completed
+100695,2026-05-24,Swathi,Chapati,4,40,160,30,8.0,138.0,Card,Completed
+100696,2026-07-03,Harish,Meals,1,150,150,50,7.5,107.5,Card,Completed
+100697,2026-01-01,Kavin,Coffee,3,40,120,20,6.0,106.0,Card,Completed
+100698,2026-06-29,Sneha,Chicken Biryani,2,250,500,10,25.0,515.0,Cash,Pending
+100699,2026-01-28,Sanjay,Chapati,2,40,80,0,4.0,84.0,Cash,Pending
+100700,2026-02-25,Harish,Parotta,3,25,75,0,3.75,78.75,UPI,Completed
+100701,2026-06-12,Ramesh,Meals,4,150,600,10,30.0,620.0,Card,Cancelled
+100702,2026-05-10,Karthik,Fried Chicken,1,280,280,20,14.0,274.0,Card,Completed
+100703,2026-05-22,Deepa,Fresh Juice,4,110,440,20,22.0,442.0,Cash,Cancelled
+100704,2026-02-14,Karthik,Meals,4,150,600,30,30.0,600.0,Card,Cancelled
+100705,2026-03-24,Lokesh,Tea,4,20,80,20,4.0,64.0,Card,Completed
+100706,2026-03-12,Akash,Noodles,3,140,420,10,21.0,431.0,Cash,Completed
+100707,2026-04-16,Swathi,Falooda,3,120,360,50,18.0,328.0,Card,Cancelled
+100708,2026-03-22,Pooja,Parotta,2,25,50,0,2.5,52.5,Card,Completed
+100709,2026-06-25,Nisha,Masala Dosa,2,80,160,20,8.0,148.0,Card,Completed
+100710,2026-07-01,Sneha,Coffee,5,40,200,10,10.0,200.0,Card,Cancelled
+100711,2026-06-20,Deepa,Ice Cream,3,90,270,50,13.5,233.5,UPI,Completed
+100712,2026-05-14,Sneha,Veg Fried Rice,4,180,720,0,36.0,756.0,Cash,Completed
+100713,2026-02-21,Sanjay,Idli,3,30,90,30,4.5,64.5,UPI,Completed
+100714,2026-01-16,Anitha,Parotta,5,25,125,0,6.25,131.25,UPI,Pending
+100715,2026-01-27,Swathi,Ice Cream,2,90,180,30,9.0,159.0,Card,Cancelled
+100716,2026-04-10,Meena,Falooda,3,120,360,30,18.0,348.0,Card,Completed
+100717,2026-04-08,Akash,Pizza,3,350,1050,20,52.5,1082.5,Cash,Completed
+100718,2026-07-10,Sanjay,Parotta,5,25,125,50,6.25,81.25,UPI,Completed
+100719,2026-06-12,Nisha,Fresh Juice,5,110,550,30,27.5,547.5,Card,Completed
+100720,2026-07-18,Vijay,Gobi Manchurian,4,170,680,0,34.0,714.0,Card,Completed
+100721,2026-02-17,Divya,Falooda,1,120,120,10,6.0,116.0,Cash,Pending
+100722,2026-03-13,Pooja,Chicken 65,2,190,380,0,19.0,399.0,Card,Completed
+100723,2026-01-02,Kavin,Burger,2,180,360,0,18.0,378.0,Cash,Completed
+100724,2026-06-02,Priya,Chapati,3,40,120,10,6.0,116.0,Card,Cancelled
+100725,2026-04-02,Rahul,Noodles,5,140,700,0,35.0,735.0,Cash,Cancelled
+100726,2026-01-18,Lokesh,Idli,4,30,120,20,6.0,106.0,Card,Pending
+100727,2026-01-24,Nisha,Paneer Butter Masala,2,220,440,30,22.0,432.0,UPI,Completed
+100728,2026-04-03,Anitha,Parotta,5,25,125,20,6.25,111.25,UPI,Cancelled
+100729,2026-07-30,Arun,Meals,3,150,450,10,22.5,462.5,Cash,Cancelled
+100730,2026-06-09,Meena,Chicken Biryani,3,250,750,10,37.5,777.5,Cash,Pending
+100731,2026-03-07,Pooja,Gobi Manchurian,1,170,170,20,8.5,158.5,UPI,Cancelled
+100732,2026-07-25,Lokesh,Burger,4,180,720,0,36.0,756.0,UPI,Completed
+100733,2026-03-24,Lokesh,Mutton Biryani,1,320,320,0,16.0,336.0,Card,Cancelled
+100734,2026-01-02,Rahul,Parotta,2,25,50,50,2.5,2.5,Card,Pending
+100735,2026-01-27,Vijay,Ice Cream,4,90,360,30,18.0,348.0,Cash,Completed
+100736,2026-01-07,Harish,Noodles,1,140,140,0,7.0,147.0,Cash,Completed
+100737,2026-02-15,Sanjay,Ice Cream,1,90,90,20,4.5,74.5,Cash,Completed
+100738,2026-04-15,Akash,Burger,4,180,720,10,36.0,746.0,UPI,Completed
+100739,2026-04-10,Sneha,Ice Cream,1,90,90,30,4.5,64.5,Card,Cancelled
+100740,2026-01-17,Ramesh,Chicken Biryani,1,250,250,0,12.5,262.5,Card,Completed
+100741,2026-03-16,Anitha,Chapati,1,40,40,0,2.0,42.0,UPI,Pending
+100742,2026-04-12,Arun,Fried Chicken,2,280,560,20,28.0,568.0,Cash,Completed
+100743,2026-07-11,Akash,Ice Cream,3,90,270,30,13.5,253.5,Cash,Completed
+100744,2026-06-23,Nisha,Veg Fried Rice,5,180,900,50,45.0,895.0,Card,Completed
+100745,2026-02-01,Priya,Veg Fried Rice,5,180,900,20,45.0,925.0,UPI,Cancelled
+100746,2026-05-21,Rahul,Gobi Manchurian,2,170,340,30,17.0,327.0,Card,Completed
+100747,2026-02-24,Deepa,Falooda,2,120,240,0,12.0,252.0,Cash,Completed
+100748,2026-06-07,Sanjay,Parotta,1,25,25,0,1.25,26.25,Card,Cancelled
+100749,2026-01-14,Pooja,Burger,5,180,900,0,45.0,945.0,UPI,Completed
+100750,2026-03-06,Sneha,Parotta,5,25,125,10,6.25,121.25,UPI,Completed
+100751,2026-02-02,Meena,Meals,3,150,450,20,22.5,452.5,Cash,Completed
+100752,2026-03-23,Keerthi,Burger,3,180,540,20,27.0,547.0,Card,Completed
+100753,2026-06-27,Ramesh,Masala Dosa,5,80,400,20,20.0,400.0,UPI,Completed
+100754,2026-04-20,Divya,Veg Fried Rice,3,180,540,0,27.0,567.0,Cash,Pending
+100755,2026-03-12,Nisha,Masala Dosa,3,80,240,10,12.0,242.0,UPI,Pending
+100756,2026-04-02,Anitha,Fried Chicken,5,280,1400,0,70.0,1470.0,Cash,Cancelled
+100757,2026-01-21,Sanjay,Masala Dosa,5,80,400,0,20.0,420.0,UPI,Completed
+100758,2026-07-06,Rahul,Veg Fried Rice,5,180,900,30,45.0,915.0,Cash,Cancelled
+100759,2026-05-29,Akash,Fresh Juice,2,110,220,0,11.0,231.0,Card,Completed
+100760,2026-05-20,Pooja,Fried Chicken,2,280,560,0,28.0,588.0,UPI,Completed
+100761,2026-07-17,Ramesh,Gobi Manchurian,2,170,340,10,17.0,347.0,Card,Cancelled
+100762,2026-01-24,Akash,Coffee,5,40,200,0,10.0,210.0,Card,Completed
+100763,2026-07-26,Swathi,Idli,5,30,150,0,7.5,157.5,UPI,Completed
+100764,2026-02-15,Ramesh,Fresh Juice,2,110,220,30,11.0,201.0,Card,Pending
+100765,2026-04-02,Priya,Paneer Butter Masala,4,220,880,0,44.0,924.0,Cash,Completed
+100766,2026-04-05,Meena,Chicken Biryani,2,250,500,20,25.0,505.0,UPI,Pending
+100767,2026-05-01,Harish,Chicken Biryani,1,250,250,30,12.5,232.5,UPI,Completed
+100768,2026-06-30,Lokesh,Chicken 65,3,190,570,20,28.5,578.5,Card,Cancelled
+100769,2026-02-14,Akash,Tea,3,20,60,20,3.0,43.0,Card,Completed
+100770,2026-05-13,Sanjay,Tea,2,20,40,20,2.0,22.0,UPI,Completed
+100771,2026-07-29,Nisha,Fried Chicken,4,280,1120,20,56.0,1156.0,Cash,Cancelled
+100772,2026-02-05,Harish,Idli,2,30,60,0,3.0,63.0,Card,Completed
+100773,2026-02-24,Karthik,Idli,2,30,60,0,3.0,63.0,Card,Completed
+100774,2026-06-19,Meena,Pizza,3,350,1050,30,52.5,1072.5,Cash,Pending
+100775,2026-06-22,Keerthi,Fried Chicken,2,280,560,20,28.0,568.0,Cash,Pending
+100776,2026-01-06,Meena,Chicken Biryani,2,250,500,20,25.0,505.0,Card,Completed
+100777,2026-02-04,Lokesh,Chicken Biryani,5,250,1250,0,62.5,1312.5,Cash,Completed
+100778,2026-03-08,Divya,Falooda,4,120,480,20,24.0,484.0,Card,Completed
+100779,2026-07-04,Anitha,Mutton Biryani,2,320,640,10,32.0,662.0,Card,Pending
+100780,2026-05-04,Divya,Paneer Butter Masala,4,220,880,20,44.0,904.0,Cash,Cancelled
+100781,2026-07-30,Divya,Chapati,5,40,200,0,10.0,210.0,Cash,Completed
+100782,2026-04-27,Swathi,Fresh Juice,1,110,110,0,5.5,115.5,UPI,Pending
+100783,2026-02-03,Sneha,Veg Fried Rice,2,180,360,20,18.0,358.0,Card,Pending
+100784,2026-02-08,Swathi,Meals,2,150,300,10,15.0,305.0,Card,Cancelled
+100785,2026-01-10,Pooja,Falooda,1,120,120,0,6.0,126.0,UPI,Completed
+100786,2026-06-04,Pooja,Veg Fried Rice,4,180,720,20,36.0,736.0,UPI,Completed
+100787,2026-01-12,Lokesh,Pizza,2,350,700,50,35.0,685.0,UPI,Pending
+100788,2026-03-31,Ramesh,Fresh Juice,1,110,110,10,5.5,105.5,Cash,Completed
+100789,2026-05-03,Meena,Mutton Biryani,3,320,960,20,48.0,988.0,Card,Pending
+100790,2026-03-07,Vijay,Veg Fried Rice,1,180,180,20,9.0,169.0,Card,Completed
+100791,2026-05-14,Arun,Tea,2,20,40,30,2.0,12.0,UPI,Pending
+100792,2026-04-03,Sneha,Masala Dosa,4,80,320,30,16.0,306.0,Card,Completed
+100793,2026-03-08,Pooja,Pizza,5,350,1750,0,87.5,1837.5,Card,Completed
+100794,2026-06-24,Akash,Parotta,4,25,100,20,5.0,85.0,Card,Pending
+100795,2026-02-15,Nisha,Ice Cream,5,90,450,10,22.5,462.5,UPI,Completed
+100796,2026-05-28,Nisha,Tea,2,20,40,50,2.0,-8.0,Card,Completed
+100797,2026-07-11,Meena,Burger,2,180,360,0,18.0,378.0,Cash,Cancelled
+100798,2026-04-13,Kavin,Ice Cream,5,90,450,30,22.5,442.5,Card,Completed
+100799,2026-02-11,Akash,Veg Fried Rice,1,180,180,50,9.0,139.0,Cash,Pending
+100800,2026-06-03,Deepa,Mutton Biryani,1,320,320,0,16.0,336.0,Cash,Completed
+100801,2026-01-21,Swathi,Chicken Biryani,4,250,1000,10,50.0,1040.0,Card,Cancelled
+100802,2026-03-15,Swathi,Chicken Biryani,2,250,500,30,25.0,495.0,UPI,Pending
+100803,2026-01-03,Vijay,Falooda,3,120,360,0,18.0,378.0,Cash,Cancelled
+100804,2026-05-11,Lokesh,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Card,Completed
+100805,2026-04-03,Meena,Veg Fried Rice,2,180,360,0,18.0,378.0,UPI,Pending
+100806,2026-04-01,Akash,Tea,5,20,100,0,5.0,105.0,Card,Completed
+100807,2026-07-08,Rahul,Mutton Biryani,5,320,1600,0,80.0,1680.0,Card,Cancelled
+100808,2026-05-30,Nisha,Coffee,3,40,120,0,6.0,126.0,Card,Completed
+100809,2026-04-27,Akash,Fresh Juice,1,110,110,0,5.5,115.5,Cash,Pending
+100810,2026-05-10,Sneha,Ice Cream,1,90,90,20,4.5,74.5,UPI,Completed
+100811,2026-01-30,Lokesh,Chicken 65,5,190,950,50,47.5,947.5,Card,Completed
+100812,2026-06-27,Harish,Tea,5,20,100,10,5.0,95.0,Cash,Completed
+100813,2026-07-18,Harish,Burger,5,180,900,50,45.0,895.0,Cash,Pending
+100814,2026-01-30,Sanjay,Mutton Biryani,4,320,1280,30,64.0,1314.0,Cash,Completed
+100815,2026-07-24,Kavin,Pizza,3,350,1050,20,52.5,1082.5,Card,Completed
+100816,2026-06-29,Sanjay,Paneer Butter Masala,3,220,660,0,33.0,693.0,UPI,Completed
+100817,2026-01-20,Pooja,Idli,4,30,120,0,6.0,126.0,UPI,Completed
+100818,2026-05-27,Sanjay,Idli,2,30,60,10,3.0,53.0,Card,Completed
+100819,2026-03-02,Meena,Chicken 65,2,190,380,0,19.0,399.0,Cash,Completed
+100820,2026-06-08,Nisha,Masala Dosa,1,80,80,0,4.0,84.0,Cash,Pending
+100821,2026-06-07,Arun,Ice Cream,1,90,90,50,4.5,44.5,UPI,Completed
+100822,2026-06-08,Kavin,Fried Chicken,5,280,1400,50,70.0,1420.0,UPI,Pending
+100823,2026-02-16,Lokesh,Chicken 65,4,190,760,0,38.0,798.0,Card,Completed
+100824,2026-01-14,Lokesh,Pizza,4,350,1400,20,70.0,1450.0,Cash,Cancelled
+100825,2026-03-30,Akash,Idli,4,30,120,0,6.0,126.0,Card,Cancelled
+100826,2026-04-28,Kavin,Veg Fried Rice,1,180,180,30,9.0,159.0,Cash,Pending
+100827,2026-05-29,Sneha,Noodles,3,140,420,20,21.0,421.0,UPI,Completed
+100828,2026-05-21,Sanjay,Paneer Butter Masala,3,220,660,10,33.0,683.0,Card,Completed
+100829,2026-04-04,Divya,Fried Chicken,4,280,1120,0,56.0,1176.0,UPI,Completed
+100830,2026-04-04,Akash,Chicken 65,4,190,760,0,38.0,798.0,Card,Completed
+100831,2026-05-28,Meena,Meals,3,150,450,50,22.5,422.5,Cash,Cancelled
+100832,2026-04-21,Akash,Parotta,2,25,50,50,2.5,2.5,Card,Completed
+100833,2026-05-02,Arun,Idli,4,30,120,10,6.0,116.0,Cash,Cancelled
+100834,2026-05-17,Kavin,Fried Chicken,3,280,840,0,42.0,882.0,Card,Cancelled
+100835,2026-01-13,Akash,Meals,2,150,300,0,15.0,315.0,Cash,Completed
+100836,2026-05-02,Sneha,Burger,3,180,540,0,27.0,567.0,UPI,Completed
+100837,2026-05-24,Pooja,Chicken 65,3,190,570,0,28.5,598.5,UPI,Completed
+100838,2026-03-31,Swathi,Parotta,5,25,125,20,6.25,111.25,Card,Cancelled
+100839,2026-02-14,Anitha,Coffee,3,40,120,30,6.0,96.0,Card,Pending
+100840,2026-07-18,Harish,Mutton Biryani,4,320,1280,20,64.0,1324.0,UPI,Pending
+100841,2026-06-11,Karthik,Idli,3,30,90,10,4.5,84.5,Card,Cancelled
+100842,2026-05-27,Akash,Mutton Biryani,1,320,320,0,16.0,336.0,UPI,Completed
+100843,2026-03-22,Kavin,Gobi Manchurian,3,170,510,20,25.5,515.5,Card,Pending
+100844,2026-03-11,Harish,Coffee,5,40,200,20,10.0,190.0,UPI,Pending
+100845,2026-02-12,Divya,Veg Fried Rice,2,180,360,30,18.0,348.0,Cash,Completed
+100846,2026-07-10,Rahul,Parotta,2,25,50,10,2.5,42.5,Cash,Completed
+100847,2026-01-17,Keerthi,Ice Cream,1,90,90,0,4.5,94.5,UPI,Cancelled
+100848,2026-07-15,Rahul,Meals,3,150,450,20,22.5,452.5,Cash,Completed
+100849,2026-06-17,Akash,Gobi Manchurian,2,170,340,0,17.0,357.0,Card,Completed
+100850,2026-04-24,Karthik,Masala Dosa,5,80,400,50,20.0,370.0,Cash,Completed
+100851,2026-01-09,Nisha,Noodles,4,140,560,10,28.0,578.0,Card,Completed
+100852,2026-05-21,Harish,Masala Dosa,5,80,400,0,20.0,420.0,Card,Cancelled
+100853,2026-04-27,Ramesh,Pizza,5,350,1750,30,87.5,1807.5,Card,Cancelled
+100854,2026-03-21,Nisha,Fried Chicken,5,280,1400,0,70.0,1470.0,Cash,Pending
+100855,2026-03-20,Nisha,Pizza,3,350,1050,0,52.5,1102.5,UPI,Completed
+100856,2026-01-01,Lokesh,Masala Dosa,3,80,240,0,12.0,252.0,UPI,Cancelled
+100857,2026-01-03,Keerthi,Fried Chicken,3,280,840,0,42.0,882.0,UPI,Completed
+100858,2026-06-02,Meena,Veg Fried Rice,5,180,900,0,45.0,945.0,Cash,Pending
+100859,2026-05-24,Deepa,Tea,2,20,40,0,2.0,42.0,Card,Pending
+100860,2026-04-07,Meena,Chicken 65,1,190,190,10,9.5,189.5,Card,Completed
+100861,2026-05-13,Swathi,Chicken 65,3,190,570,30,28.5,568.5,Card,Cancelled
+100862,2026-07-27,Sanjay,Pizza,2,350,700,50,35.0,685.0,Cash,Completed
+100863,2026-02-04,Anitha,Meals,4,150,600,20,30.0,610.0,UPI,Completed
+100864,2026-06-29,Swathi,Fried Chicken,2,280,560,0,28.0,588.0,Cash,Completed
+100865,2026-01-13,Pooja,Veg Fried Rice,2,180,360,0,18.0,378.0,UPI,Completed
+100866,2026-02-02,Harish,Veg Fried Rice,2,180,360,0,18.0,378.0,Cash,Completed
+100867,2026-05-07,Vijay,Noodles,4,140,560,0,28.0,588.0,UPI,Completed
+100868,2026-04-29,Priya,Noodles,1,140,140,50,7.0,97.0,Cash,Completed
+100869,2026-03-10,Akash,Mutton Biryani,5,320,1600,10,80.0,1670.0,Cash,Completed
+100870,2026-03-06,Akash,Veg Fried Rice,1,180,180,50,9.0,139.0,Card,Completed
+100871,2026-04-09,Harish,Paneer Butter Masala,1,220,220,0,11.0,231.0,UPI,Completed
+100872,2026-05-14,Vijay,Fried Chicken,4,280,1120,30,56.0,1146.0,UPI,Completed
+100873,2026-02-10,Priya,Ice Cream,5,90,450,0,22.5,472.5,UPI,Pending
+100874,2026-06-13,Anitha,Parotta,3,25,75,0,3.75,78.75,Card,Completed
+100875,2026-01-29,Meena,Pizza,3,350,1050,0,52.5,1102.5,Cash,Completed
+100876,2026-05-30,Sneha,Tea,2,20,40,0,2.0,42.0,Cash,Cancelled
+100877,2026-07-20,Keerthi,Chapati,2,40,80,0,4.0,84.0,Cash,Completed
+100878,2026-02-10,Keerthi,Mutton Biryani,5,320,1600,0,80.0,1680.0,Card,Completed
+100879,2026-01-16,Nisha,Masala Dosa,5,80,400,50,20.0,370.0,Cash,Completed
+100880,2026-05-05,Meena,Noodles,5,140,700,50,35.0,685.0,Card,Completed
+100881,2026-07-26,Harish,Parotta,1,25,25,30,1.25,-3.75,UPI,Completed
+100882,2026-07-05,Karthik,Chicken 65,1,190,190,10,9.5,189.5,Card,Pending
+100883,2026-05-24,Anitha,Ice Cream,4,90,360,0,18.0,378.0,Card,Completed
+100884,2026-05-20,Nisha,Noodles,4,140,560,0,28.0,588.0,Card,Cancelled
+100885,2026-02-11,Rahul,Falooda,2,120,240,10,12.0,242.0,UPI,Completed
+100886,2026-05-19,Nisha,Burger,1,180,180,50,9.0,139.0,Card,Cancelled
+100887,2026-04-08,Divya,Veg Fried Rice,5,180,900,50,45.0,895.0,UPI,Cancelled
+100888,2026-03-03,Kavin,Mutton Biryani,5,320,1600,50,80.0,1630.0,UPI,Completed
+100889,2026-05-15,Keerthi,Ice Cream,2,90,180,20,9.0,169.0,UPI,Completed
+100890,2026-04-15,Kavin,Meals,1,150,150,20,7.5,137.5,Card,Completed
+100891,2026-01-12,Karthik,Idli,1,30,30,0,1.5,31.5,Cash,Pending
+100892,2026-02-19,Sneha,Chicken Biryani,5,250,1250,30,62.5,1282.5,UPI,Pending
+100893,2026-05-15,Swathi,Fresh Juice,3,110,330,0,16.5,346.5,UPI,Completed
+100894,2026-06-05,Rahul,Veg Fried Rice,2,180,360,30,18.0,348.0,UPI,Completed
+100895,2026-04-30,Priya,Coffee,5,40,200,30,10.0,180.0,UPI,Completed
+100896,2026-07-23,Priya,Chapati,3,40,120,20,6.0,106.0,Cash,Completed
+100897,2026-03-19,Rahul,Parotta,5,25,125,0,6.25,131.25,Cash,Completed
+100898,2026-05-17,Akash,Parotta,2,25,50,20,2.5,32.5,Card,Completed
+100899,2026-05-26,Divya,Ice Cream,5,90,450,10,22.5,462.5,Card,Completed
+100900,2026-07-16,Ramesh,Coffee,4,40,160,30,8.0,138.0,Card,Pending
+100901,2026-01-27,Divya,Idli,5,30,150,10,7.5,147.5,Card,Completed
+100902,2026-06-18,Divya,Ice Cream,5,90,450,10,22.5,462.5,UPI,Completed
+100903,2026-05-21,Kavin,Coffee,4,40,160,50,8.0,118.0,Card,Pending
+100904,2026-07-05,Kavin,Chapati,2,40,80,20,4.0,64.0,Card,Completed
+100905,2026-04-07,Pooja,Chicken 65,3,190,570,10,28.5,588.5,UPI,Pending
+100906,2026-01-01,Priya,Gobi Manchurian,5,170,850,0,42.5,892.5,Card,Completed
+100907,2026-03-19,Arun,Gobi Manchurian,2,170,340,0,17.0,357.0,UPI,Completed
+100908,2026-07-17,Sanjay,Ice Cream,5,90,450,20,22.5,452.5,Card,Cancelled
+100909,2026-02-09,Sneha,Chicken Biryani,4,250,1000,0,50.0,1050.0,Cash,Completed
+100910,2026-03-09,Nisha,Fresh Juice,2,110,220,0,11.0,231.0,UPI,Completed
+100911,2026-01-24,Ramesh,Tea,5,20,100,0,5.0,105.0,Card,Completed
+100912,2026-07-05,Kavin,Fried Chicken,2,280,560,10,28.0,578.0,Card,Cancelled
+100913,2026-07-29,Sneha,Chapati,3,40,120,0,6.0,126.0,Card,Cancelled
+100914,2026-04-08,Rahul,Chicken Biryani,3,250,750,0,37.5,787.5,UPI,Pending
+100915,2026-01-31,Meena,Chapati,1,40,40,30,2.0,12.0,Card,Pending
+100916,2026-01-14,Anitha,Falooda,1,120,120,0,6.0,126.0,Card,Cancelled
+100917,2026-02-08,Kavin,Falooda,2,120,240,0,12.0,252.0,Cash,Pending
+100918,2026-04-25,Swathi,Fresh Juice,5,110,550,0,27.5,577.5,Cash,Pending
+100919,2026-03-16,Akash,Masala Dosa,2,80,160,0,8.0,168.0,Cash,Pending
+100920,2026-05-27,Priya,Ice Cream,4,90,360,0,18.0,378.0,Cash,Pending
+100921,2026-05-09,Deepa,Masala Dosa,2,80,160,10,8.0,158.0,Card,Completed
+100922,2026-05-05,Akash,Fresh Juice,2,110,220,20,11.0,211.0,Card,Cancelled
+100923,2026-03-05,Meena,Mutton Biryani,3,320,960,50,48.0,958.0,UPI,Completed
+100924,2026-06-25,Ramesh,Mutton Biryani,1,320,320,30,16.0,306.0,UPI,Pending
+100925,2026-04-04,Nisha,Parotta,3,25,75,0,3.75,78.75,Card,Completed
+100926,2026-07-17,Anitha,Idli,3,30,90,20,4.5,74.5,UPI,Cancelled
+100927,2026-02-07,Harish,Chicken Biryani,2,250,500,0,25.0,525.0,Card,Completed
+100928,2026-02-09,Rahul,Meals,1,150,150,0,7.5,157.5,Card,Completed
+100929,2026-07-29,Anitha,Veg Fried Rice,3,180,540,30,27.0,537.0,Cash,Completed
+100930,2026-04-26,Keerthi,Veg Fried Rice,3,180,540,0,27.0,567.0,Card,Cancelled
+100931,2026-02-24,Vijay,Ice Cream,5,90,450,50,22.5,422.5,UPI,Cancelled
+100932,2026-05-04,Swathi,Masala Dosa,1,80,80,10,4.0,74.0,Card,Cancelled
+100933,2026-01-12,Sanjay,Idli,1,30,30,0,1.5,31.5,Cash,Cancelled
+100934,2026-03-11,Priya,Burger,1,180,180,0,9.0,189.0,UPI,Completed
+100935,2026-06-19,Nisha,Meals,1,150,150,0,7.5,157.5,Card,Pending
+100936,2026-03-01,Akash,Falooda,1,120,120,0,6.0,126.0,UPI,Cancelled
+100937,2026-05-17,Rahul,Idli,2,30,60,20,3.0,43.0,UPI,Cancelled
+100938,2026-07-02,Arun,Chicken Biryani,2,250,500,20,25.0,505.0,UPI,Completed
+100939,2026-05-06,Akash,Idli,1,30,30,0,1.5,31.5,Card,Completed
+100940,2026-04-01,Anitha,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Cash,Completed
+100941,2026-04-10,Arun,Ice Cream,3,90,270,0,13.5,283.5,Cash,Completed
+100942,2026-04-11,Karthik,Mutton Biryani,4,320,1280,20,64.0,1324.0,Card,Cancelled
+100943,2026-06-10,Meena,Pizza,2,350,700,20,35.0,715.0,Cash,Pending
+100944,2026-03-21,Swathi,Noodles,4,140,560,20,28.0,568.0,Cash,Completed
+100945,2026-06-17,Karthik,Fresh Juice,5,110,550,30,27.5,547.5,Cash,Completed
+100946,2026-03-21,Lokesh,Masala Dosa,4,80,320,50,16.0,286.0,Cash,Cancelled
+100947,2026-02-10,Kavin,Mutton Biryani,5,320,1600,20,80.0,1660.0,Card,Completed
+100948,2026-02-17,Kavin,Masala Dosa,1,80,80,50,4.0,34.0,UPI,Pending
+100949,2026-04-16,Anitha,Burger,3,180,540,0,27.0,567.0,Cash,Completed
+100950,2026-02-03,Divya,Veg Fried Rice,5,180,900,20,45.0,925.0,UPI,Cancelled
+100951,2026-05-26,Swathi,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Cash,Completed
+100952,2026-04-02,Rahul,Fried Chicken,2,280,560,20,28.0,568.0,Card,Pending
+100953,2026-07-02,Nisha,Idli,4,30,120,10,6.0,116.0,UPI,Completed
+100954,2026-02-11,Vijay,Paneer Butter Masala,1,220,220,10,11.0,221.0,Cash,Completed
+100955,2026-04-16,Meena,Parotta,2,25,50,0,2.5,52.5,Cash,Pending
+100956,2026-06-07,Keerthi,Noodles,4,140,560,0,28.0,588.0,UPI,Pending
+100957,2026-07-18,Priya,Chapati,4,40,160,30,8.0,138.0,UPI,Pending
+100958,2026-06-06,Ramesh,Chapati,5,40,200,20,10.0,190.0,Card,Completed
+100959,2026-05-14,Sneha,Burger,4,180,720,50,36.0,706.0,Cash,Completed
+100960,2026-05-13,Pooja,Tea,1,20,20,20,1.0,1.0,UPI,Cancelled
+100961,2026-07-15,Priya,Parotta,3,25,75,10,3.75,68.75,UPI,Completed
+100962,2026-07-18,Anitha,Burger,2,180,360,10,18.0,368.0,UPI,Cancelled
+100963,2026-01-14,Lokesh,Masala Dosa,4,80,320,50,16.0,286.0,Card,Pending
+100964,2026-01-24,Lokesh,Meals,2,150,300,50,15.0,265.0,Card,Cancelled
+100965,2026-02-04,Akash,Pizza,3,350,1050,10,52.5,1092.5,Cash,Completed
+100966,2026-04-27,Ramesh,Parotta,4,25,100,0,5.0,105.0,UPI,Completed
+100967,2026-06-27,Divya,Meals,1,150,150,0,7.5,157.5,Card,Pending
+100968,2026-06-12,Nisha,Mutton Biryani,5,320,1600,30,80.0,1650.0,UPI,Cancelled
+100969,2026-06-06,Divya,Tea,5,20,100,10,5.0,95.0,Cash,Completed
+100970,2026-03-27,Ramesh,Masala Dosa,2,80,160,50,8.0,118.0,Cash,Completed
+100971,2026-07-16,Priya,Pizza,3,350,1050,0,52.5,1102.5,Card,Pending
+100972,2026-03-15,Divya,Meals,2,150,300,0,15.0,315.0,Cash,Cancelled
+100973,2026-07-15,Sanjay,Veg Fried Rice,4,180,720,10,36.0,746.0,UPI,Cancelled
+100974,2026-07-26,Arun,Chapati,4,40,160,0,8.0,168.0,Cash,Cancelled
+100975,2026-06-18,Keerthi,Burger,4,180,720,10,36.0,746.0,Cash,Cancelled
+100976,2026-06-03,Arun,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Card,Cancelled
+100977,2026-07-29,Vijay,Chicken Biryani,2,250,500,0,25.0,525.0,Cash,Completed
+100978,2026-01-10,Karthik,Chicken Biryani,5,250,1250,50,62.5,1262.5,Card,Completed
+100979,2026-03-26,Rahul,Chicken Biryani,1,250,250,10,12.5,252.5,Cash,Completed
+100980,2026-06-22,Anitha,Chapati,5,40,200,20,10.0,190.0,Card,Completed
+100981,2026-04-27,Ramesh,Coffee,1,40,40,0,2.0,42.0,UPI,Completed
+100982,2026-04-05,Akash,Mutton Biryani,4,320,1280,50,64.0,1294.0,Card,Completed
+100983,2026-03-16,Keerthi,Masala Dosa,1,80,80,30,4.0,54.0,UPI,Completed
+100984,2026-05-15,Deepa,Falooda,2,120,240,30,12.0,222.0,Cash,Cancelled
+100985,2026-01-15,Sneha,Fresh Juice,5,110,550,0,27.5,577.5,UPI,Cancelled
+100986,2026-07-21,Anitha,Pizza,5,350,1750,50,87.5,1787.5,UPI,Completed
+100987,2026-05-15,Ramesh,Chapati,3,40,120,0,6.0,126.0,Card,Cancelled
+100988,2026-05-08,Lokesh,Fried Chicken,4,280,1120,50,56.0,1126.0,Cash,Cancelled
+100989,2026-03-01,Anitha,Parotta,1,25,25,0,1.25,26.25,Cash,Pending
+100990,2026-06-10,Sneha,Parotta,5,25,125,10,6.25,121.25,UPI,Completed
+100991,2026-03-27,Nisha,Ice Cream,2,90,180,0,9.0,189.0,Card,Completed
+100992,2026-06-26,Anitha,Chicken 65,1,190,190,0,9.5,199.5,UPI,Cancelled
+100993,2026-05-21,Kavin,Veg Fried Rice,1,180,180,30,9.0,159.0,UPI,Completed
+100994,2026-04-12,Ramesh,Chapati,1,40,40,50,2.0,-8.0,Cash,Completed
+100995,2026-03-26,Kavin,Fried Chicken,4,280,1120,50,56.0,1126.0,Cash,Completed
+100996,2026-05-04,Karthik,Burger,5,180,900,0,45.0,945.0,UPI,Pending
+100997,2026-07-10,Priya,Falooda,3,120,360,20,18.0,358.0,Card,Completed
+100998,2026-05-23,Pooja,Veg Fried Rice,2,180,360,20,18.0,358.0,Card,Completed
+100999,2026-07-24,Nisha,Mutton Biryani,2,320,640,0,32.0,672.0,Cash,Completed
+101000,2026-04-07,Pooja,Idli,5,30,150,20,7.5,137.5,UPI,Completed
+101001,2026-06-02,Sneha,Gobi Manchurian,3,170,510,30,25.5,505.5,Cash,Completed
+101002,2026-04-16,Rahul,Fried Chicken,2,280,560,0,28.0,588.0,UPI,Completed
+101003,2026-02-25,Lokesh,Gobi Manchurian,2,170,340,0,17.0,357.0,UPI,Completed
+101004,2026-07-19,Vijay,Mutton Biryani,4,320,1280,20,64.0,1324.0,Cash,Pending
+101005,2026-05-09,Karthik,Parotta,3,25,75,10,3.75,68.75,Card,Cancelled
+101006,2026-03-21,Kavin,Masala Dosa,1,80,80,50,4.0,34.0,Card,Completed
+101007,2026-02-22,Priya,Burger,4,180,720,30,36.0,726.0,Card,Completed
+101008,2026-01-02,Anitha,Chicken Biryani,5,250,1250,50,62.5,1262.5,Cash,Completed
+101009,2026-04-30,Priya,Meals,5,150,750,50,37.5,737.5,Card,Completed
+101010,2026-01-06,Ramesh,Gobi Manchurian,2,170,340,0,17.0,357.0,Cash,Completed
+101011,2026-03-15,Sanjay,Ice Cream,3,90,270,50,13.5,233.5,UPI,Completed
+101012,2026-03-11,Karthik,Idli,3,30,90,0,4.5,94.5,Cash,Cancelled
+101013,2026-05-24,Lokesh,Meals,2,150,300,20,15.0,295.0,UPI,Cancelled
+101014,2026-03-23,Sanjay,Masala Dosa,3,80,240,20,12.0,232.0,Cash,Completed
+101015,2026-01-19,Anitha,Chapati,3,40,120,20,6.0,106.0,UPI,Completed
+101016,2026-02-03,Arun,Fried Chicken,1,280,280,0,14.0,294.0,UPI,Completed
+101017,2026-01-23,Deepa,Tea,2,20,40,30,2.0,12.0,Card,Cancelled
+101018,2026-06-11,Harish,Chapati,3,40,120,0,6.0,126.0,UPI,Completed
+101019,2026-07-02,Pooja,Mutton Biryani,4,320,1280,20,64.0,1324.0,Cash,Completed
+101020,2026-07-28,Harish,Meals,4,150,600,0,30.0,630.0,Card,Pending
+101021,2026-05-01,Meena,Paneer Butter Masala,2,220,440,50,22.0,412.0,Card,Completed
+101022,2026-04-04,Akash,Idli,3,30,90,50,4.5,44.5,UPI,Pending
+101023,2026-05-05,Arun,Mutton Biryani,4,320,1280,0,64.0,1344.0,UPI,Pending
+101024,2026-04-29,Divya,Gobi Manchurian,3,170,510,20,25.5,515.5,Card,Completed
+101025,2026-05-11,Sneha,Tea,1,20,20,0,1.0,21.0,Card,Completed
+101026,2026-07-22,Anitha,Ice Cream,4,90,360,10,18.0,368.0,Card,Pending
+101027,2026-03-03,Swathi,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,UPI,Pending
+101028,2026-01-17,Kavin,Parotta,5,25,125,10,6.25,121.25,UPI,Cancelled
+101029,2026-07-21,Kavin,Ice Cream,2,90,180,0,9.0,189.0,Card,Completed
+101030,2026-07-09,Ramesh,Fried Chicken,1,280,280,20,14.0,274.0,Card,Pending
+101031,2026-03-25,Pooja,Meals,4,150,600,0,30.0,630.0,UPI,Pending
+101032,2026-01-18,Swathi,Meals,5,150,750,50,37.5,737.5,UPI,Completed
+101033,2026-05-07,Priya,Mutton Biryani,2,320,640,50,32.0,622.0,Cash,Cancelled
+101034,2026-07-13,Arun,Masala Dosa,2,80,160,10,8.0,158.0,Card,Completed
+101035,2026-04-10,Swathi,Fresh Juice,4,110,440,0,22.0,462.0,Cash,Completed
+101036,2026-03-18,Ramesh,Gobi Manchurian,4,170,680,30,34.0,684.0,UPI,Completed
+101037,2026-05-30,Arun,Chapati,5,40,200,10,10.0,200.0,Cash,Completed
+101038,2026-01-16,Nisha,Ice Cream,1,90,90,0,4.5,94.5,Card,Cancelled
+101039,2026-07-30,Nisha,Meals,3,150,450,50,22.5,422.5,Cash,Completed
+101040,2026-04-21,Ramesh,Tea,3,20,60,30,3.0,33.0,UPI,Pending
+101041,2026-04-08,Deepa,Ice Cream,2,90,180,30,9.0,159.0,Cash,Pending
+101042,2026-02-05,Vijay,Ice Cream,4,90,360,50,18.0,328.0,UPI,Pending
+101043,2026-02-09,Anitha,Masala Dosa,2,80,160,0,8.0,168.0,Cash,Completed
+101044,2026-02-06,Keerthi,Pizza,2,350,700,0,35.0,735.0,Cash,Pending
+101045,2026-04-27,Swathi,Pizza,5,350,1750,0,87.5,1837.5,UPI,Cancelled
+101046,2026-04-19,Pooja,Burger,4,180,720,0,36.0,756.0,Cash,Completed
+101047,2026-04-19,Swathi,Veg Fried Rice,5,180,900,10,45.0,935.0,Card,Completed
+101048,2026-07-02,Lokesh,Chicken 65,4,190,760,20,38.0,778.0,Card,Completed
+101049,2026-01-09,Priya,Fresh Juice,4,110,440,30,22.0,432.0,UPI,Completed
+101050,2026-05-29,Keerthi,Mutton Biryani,2,320,640,30,32.0,642.0,Card,Cancelled
+101051,2026-07-12,Sanjay,Burger,5,180,900,0,45.0,945.0,Card,Cancelled
+101052,2026-01-23,Meena,Fried Chicken,1,280,280,30,14.0,264.0,Card,Cancelled
+101053,2026-07-24,Ramesh,Gobi Manchurian,5,170,850,0,42.5,892.5,UPI,Cancelled
+101054,2026-07-19,Arun,Fried Chicken,4,280,1120,20,56.0,1156.0,UPI,Cancelled
+101055,2026-07-07,Kavin,Pizza,3,350,1050,50,52.5,1052.5,UPI,Completed
+101056,2026-02-12,Priya,Chapati,3,40,120,30,6.0,96.0,Card,Completed
+101057,2026-01-16,Keerthi,Fresh Juice,2,110,220,20,11.0,211.0,Cash,Completed
+101058,2026-07-27,Swathi,Veg Fried Rice,3,180,540,10,27.0,557.0,Cash,Completed
+101059,2026-05-10,Rahul,Chicken 65,3,190,570,0,28.5,598.5,Card,Completed
+101060,2026-03-12,Sanjay,Veg Fried Rice,1,180,180,20,9.0,169.0,Cash,Cancelled
+101061,2026-07-09,Karthik,Burger,3,180,540,50,27.0,517.0,Cash,Completed
+101062,2026-07-20,Meena,Fried Chicken,2,280,560,50,28.0,538.0,Card,Completed
+101063,2026-03-29,Rahul,Masala Dosa,5,80,400,50,20.0,370.0,Cash,Pending
+101064,2026-07-12,Deepa,Tea,2,20,40,30,2.0,12.0,UPI,Completed
+101065,2026-02-23,Ramesh,Coffee,1,40,40,30,2.0,12.0,UPI,Completed
+101066,2026-01-14,Divya,Burger,4,180,720,10,36.0,746.0,UPI,Pending
+101067,2026-07-11,Pooja,Paneer Butter Masala,4,220,880,30,44.0,894.0,Card,Pending
+101068,2026-05-02,Sanjay,Masala Dosa,5,80,400,50,20.0,370.0,UPI,Completed
+101069,2026-03-15,Harish,Tea,3,20,60,20,3.0,43.0,Card,Completed
+101070,2026-01-25,Pooja,Coffee,4,40,160,20,8.0,148.0,Card,Completed
+101071,2026-03-27,Sanjay,Chicken 65,1,190,190,0,9.5,199.5,Card,Cancelled
+101072,2026-04-11,Harish,Paneer Butter Masala,5,220,1100,50,55.0,1105.0,Cash,Cancelled
+101073,2026-03-28,Divya,Noodles,5,140,700,0,35.0,735.0,Card,Completed
+101074,2026-01-18,Arun,Pizza,1,350,350,20,17.5,347.5,Cash,Pending
+101075,2026-03-31,Meena,Gobi Manchurian,3,170,510,0,25.5,535.5,Cash,Completed
+101076,2026-06-08,Rahul,Chicken Biryani,5,250,1250,30,62.5,1282.5,Cash,Cancelled
+101077,2026-06-13,Sneha,Meals,1,150,150,50,7.5,107.5,Card,Completed
+101078,2026-04-07,Ramesh,Idli,1,30,30,30,1.5,1.5,Cash,Completed
+101079,2026-03-17,Harish,Mutton Biryani,4,320,1280,0,64.0,1344.0,UPI,Completed
+101080,2026-03-07,Divya,Mutton Biryani,3,320,960,50,48.0,958.0,Cash,Pending
+101081,2026-04-10,Kavin,Chicken Biryani,3,250,750,50,37.5,737.5,UPI,Completed
+101082,2026-04-23,Rahul,Fried Chicken,2,280,560,20,28.0,568.0,UPI,Completed
+101083,2026-06-15,Keerthi,Meals,2,150,300,20,15.0,295.0,UPI,Completed
+101084,2026-06-07,Sneha,Burger,3,180,540,0,27.0,567.0,Cash,Completed
+101085,2026-01-19,Ramesh,Chicken 65,4,190,760,0,38.0,798.0,UPI,Completed
+101086,2026-06-17,Arun,Chicken Biryani,4,250,1000,0,50.0,1050.0,Cash,Completed
+101087,2026-04-11,Ramesh,Veg Fried Rice,5,180,900,30,45.0,915.0,UPI,Pending
+101088,2026-04-22,Akash,Mutton Biryani,5,320,1600,0,80.0,1680.0,Cash,Pending
+101089,2026-06-26,Keerthi,Meals,5,150,750,20,37.5,767.5,UPI,Completed
+101090,2026-06-24,Anitha,Tea,1,20,20,30,1.0,-9.0,Card,Completed
+101091,2026-04-04,Pooja,Noodles,1,140,140,50,7.0,97.0,UPI,Completed
+101092,2026-06-15,Vijay,Idli,5,30,150,0,7.5,157.5,UPI,Completed
+101093,2026-03-18,Akash,Meals,3,150,450,10,22.5,462.5,Cash,Pending
+101094,2026-07-08,Vijay,Masala Dosa,1,80,80,0,4.0,84.0,Cash,Cancelled
+101095,2026-03-03,Keerthi,Tea,1,20,20,50,1.0,-29.0,Card,Completed
+101096,2026-05-08,Pooja,Burger,1,180,180,0,9.0,189.0,UPI,Completed
+101097,2026-03-28,Priya,Tea,1,20,20,0,1.0,21.0,Card,Cancelled
+101098,2026-04-28,Pooja,Masala Dosa,5,80,400,0,20.0,420.0,Cash,Completed
+101099,2026-07-08,Karthik,Fried Chicken,1,280,280,10,14.0,284.0,Card,Completed
+101100,2026-03-04,Karthik,Veg Fried Rice,2,180,360,30,18.0,348.0,Cash,Completed
+101101,2026-07-30,Sneha,Burger,5,180,900,0,45.0,945.0,Card,Completed
+101102,2026-07-29,Sneha,Meals,4,150,600,20,30.0,610.0,Card,Completed
+101103,2026-01-17,Vijay,Pizza,3,350,1050,50,52.5,1052.5,Card,Pending
+101104,2026-03-25,Sneha,Fresh Juice,5,110,550,0,27.5,577.5,UPI,Completed
+101105,2026-07-15,Priya,Fresh Juice,2,110,220,0,11.0,231.0,Cash,Completed
+101106,2026-03-12,Karthik,Pizza,2,350,700,30,35.0,705.0,UPI,Cancelled
+101107,2026-02-12,Harish,Paneer Butter Masala,5,220,1100,0,55.0,1155.0,Cash,Completed
+101108,2026-07-22,Swathi,Tea,2,20,40,0,2.0,42.0,UPI,Completed
+101109,2026-01-02,Arun,Idli,1,30,30,30,1.5,1.5,Card,Cancelled
+101110,2026-03-14,Deepa,Fried Chicken,2,280,560,0,28.0,588.0,Cash,Completed
+101111,2026-05-14,Harish,Pizza,2,350,700,0,35.0,735.0,Card,Completed
+101112,2026-06-02,Divya,Fried Chicken,5,280,1400,0,70.0,1470.0,Card,Completed
+101113,2026-03-31,Deepa,Veg Fried Rice,5,180,900,0,45.0,945.0,Cash,Completed
+101114,2026-05-16,Sneha,Chapati,3,40,120,50,6.0,76.0,Card,Cancelled
+101115,2026-02-26,Harish,Parotta,3,25,75,0,3.75,78.75,Cash,Completed
+101116,2026-07-23,Karthik,Fried Chicken,4,280,1120,0,56.0,1176.0,Cash,Completed
+101117,2026-01-14,Nisha,Gobi Manchurian,2,170,340,10,17.0,347.0,UPI,Completed
+101118,2026-06-07,Harish,Chicken Biryani,1,250,250,30,12.5,232.5,Cash,Cancelled
+101119,2026-02-15,Divya,Veg Fried Rice,4,180,720,20,36.0,736.0,Cash,Completed
+101120,2026-03-02,Harish,Fresh Juice,5,110,550,0,27.5,577.5,UPI,Completed
+101121,2026-07-11,Kavin,Paneer Butter Masala,1,220,220,0,11.0,231.0,Cash,Completed
+101122,2026-03-02,Deepa,Parotta,4,25,100,0,5.0,105.0,Cash,Pending
+101123,2026-05-30,Keerthi,Chicken Biryani,4,250,1000,0,50.0,1050.0,Cash,Cancelled
+101124,2026-04-27,Divya,Tea,3,20,60,0,3.0,63.0,UPI,Completed
+101125,2026-06-11,Nisha,Chicken 65,2,190,380,0,19.0,399.0,Cash,Completed
+101126,2026-06-27,Ramesh,Chicken Biryani,3,250,750,0,37.5,787.5,Cash,Pending
+101127,2026-04-28,Deepa,Idli,3,30,90,0,4.5,94.5,UPI,Cancelled
+101128,2026-02-10,Swathi,Idli,5,30,150,20,7.5,137.5,Cash,Completed
+101129,2026-04-16,Lokesh,Fried Chicken,2,280,560,20,28.0,568.0,UPI,Pending
+101130,2026-03-13,Arun,Pizza,2,350,700,0,35.0,735.0,UPI,Pending
+101131,2026-05-29,Meena,Fresh Juice,2,110,220,20,11.0,211.0,Cash,Pending
+101132,2026-01-12,Priya,Fried Chicken,5,280,1400,0,70.0,1470.0,UPI,Cancelled
+101133,2026-04-11,Keerthi,Meals,4,150,600,10,30.0,620.0,Cash,Completed
+101134,2026-05-23,Arun,Pizza,2,350,700,0,35.0,735.0,UPI,Completed
+101135,2026-03-03,Rahul,Veg Fried Rice,4,180,720,30,36.0,726.0,UPI,Completed
+101136,2026-06-30,Harish,Fresh Juice,5,110,550,0,27.5,577.5,UPI,Pending
+101137,2026-07-17,Karthik,Tea,2,20,40,50,2.0,-8.0,UPI,Pending
+101138,2026-06-30,Arun,Mutton Biryani,4,320,1280,30,64.0,1314.0,UPI,Cancelled
+101139,2026-01-09,Anitha,Pizza,3,350,1050,30,52.5,1072.5,Card,Cancelled
+101140,2026-05-28,Vijay,Mutton Biryani,5,320,1600,0,80.0,1680.0,Card,Completed
+101141,2026-05-12,Nisha,Chicken Biryani,1,250,250,10,12.5,252.5,UPI,Pending
+101142,2026-06-08,Priya,Coffee,3,40,120,0,6.0,126.0,Card,Cancelled
+101143,2026-06-30,Rahul,Ice Cream,2,90,180,0,9.0,189.0,UPI,Completed
+101144,2026-05-19,Sneha,Fried Chicken,5,280,1400,50,70.0,1420.0,Card,Completed
+101145,2026-07-12,Meena,Noodles,3,140,420,0,21.0,441.0,Card,Pending
+101146,2026-03-12,Priya,Mutton Biryani,3,320,960,0,48.0,1008.0,UPI,Pending
+101147,2026-05-09,Lokesh,Meals,4,150,600,30,30.0,600.0,Card,Cancelled
+101148,2026-03-16,Harish,Chapati,3,40,120,50,6.0,76.0,Card,Completed
+101149,2026-02-18,Harish,Mutton Biryani,1,320,320,10,16.0,326.0,Cash,Completed
+101150,2026-01-20,Sneha,Idli,3,30,90,0,4.5,94.5,Card,Completed
+101151,2026-05-08,Karthik,Parotta,5,25,125,30,6.25,101.25,Cash,Completed
+101152,2026-04-17,Pooja,Masala Dosa,4,80,320,0,16.0,336.0,UPI,Pending
+101153,2026-07-08,Arun,Gobi Manchurian,2,170,340,0,17.0,357.0,Cash,Completed
+101154,2026-05-14,Kavin,Pizza,5,350,1750,0,87.5,1837.5,Card,Completed
+101155,2026-05-05,Ramesh,Falooda,5,120,600,10,30.0,620.0,UPI,Completed
+101156,2026-05-26,Karthik,Gobi Manchurian,2,170,340,50,17.0,307.0,UPI,Completed
+101157,2026-05-04,Nisha,Gobi Manchurian,1,170,170,0,8.5,178.5,UPI,Completed
+101158,2026-04-27,Divya,Chapati,2,40,80,30,4.0,54.0,Card,Completed
+101159,2026-02-16,Divya,Masala Dosa,2,80,160,0,8.0,168.0,Cash,Completed
+101160,2026-03-23,Ramesh,Masala Dosa,4,80,320,0,16.0,336.0,UPI,Completed
+101161,2026-02-22,Pooja,Chicken Biryani,3,250,750,0,37.5,787.5,Cash,Completed
+101162,2026-04-25,Pooja,Idli,5,30,150,0,7.5,157.5,Cash,Completed
+101163,2026-04-14,Keerthi,Masala Dosa,4,80,320,0,16.0,336.0,Cash,Completed
+101164,2026-07-09,Pooja,Falooda,3,120,360,30,18.0,348.0,Card,Completed
+101165,2026-05-02,Anitha,Fresh Juice,2,110,220,50,11.0,181.0,Card,Pending
+101166,2026-03-28,Sneha,Fried Chicken,1,280,280,0,14.0,294.0,Card,Cancelled
+101167,2026-01-30,Anitha,Veg Fried Rice,4,180,720,20,36.0,736.0,Cash,Pending
+101168,2026-04-02,Rahul,Noodles,1,140,140,20,7.0,127.0,Card,Completed
+101169,2026-05-30,Lokesh,Paneer Butter Masala,3,220,660,0,33.0,693.0,Cash,Completed
+101170,2026-05-18,Harish,Mutton Biryani,5,320,1600,10,80.0,1670.0,Cash,Pending
+101171,2026-03-23,Swathi,Chapati,5,40,200,0,10.0,210.0,Card,Completed
+101172,2026-04-12,Karthik,Pizza,3,350,1050,10,52.5,1092.5,UPI,Completed
+101173,2026-03-14,Nisha,Coffee,3,40,120,10,6.0,116.0,Card,Completed
+101174,2026-02-25,Harish,Pizza,4,350,1400,0,70.0,1470.0,Cash,Pending
+101175,2026-07-06,Deepa,Masala Dosa,5,80,400,20,20.0,400.0,Cash,Completed
+101176,2026-02-23,Anitha,Fried Chicken,5,280,1400,0,70.0,1470.0,Cash,Cancelled
+101177,2026-07-13,Akash,Mutton Biryani,1,320,320,10,16.0,326.0,Card,Completed
+101178,2026-04-17,Divya,Ice Cream,4,90,360,30,18.0,348.0,Card,Completed
+101179,2026-02-21,Divya,Tea,3,20,60,20,3.0,43.0,UPI,Completed
+101180,2026-07-30,Anitha,Fresh Juice,3,110,330,10,16.5,336.5,Card,Pending
+101181,2026-02-27,Arun,Veg Fried Rice,2,180,360,0,18.0,378.0,UPI,Pending
+101182,2026-02-01,Anitha,Pizza,2,350,700,10,35.0,725.0,Card,Completed
+101183,2026-01-08,Sneha,Chicken 65,4,190,760,0,38.0,798.0,Card,Completed
+101184,2026-05-29,Keerthi,Fresh Juice,4,110,440,50,22.0,412.0,UPI,Pending
+101185,2026-06-27,Sneha,Coffee,5,40,200,30,10.0,180.0,Card,Completed
+101186,2026-03-08,Divya,Fresh Juice,1,110,110,0,5.5,115.5,UPI,Pending
+101187,2026-06-27,Karthik,Coffee,2,40,80,0,4.0,84.0,UPI,Completed
+101188,2026-04-18,Nisha,Chicken Biryani,3,250,750,0,37.5,787.5,Card,Completed
+101189,2026-05-12,Vijay,Idli,1,30,30,20,1.5,11.5,Cash,Cancelled
+101190,2026-03-24,Kavin,Gobi Manchurian,3,170,510,30,25.5,505.5,Card,Completed
+101191,2026-01-25,Pooja,Fresh Juice,3,110,330,50,16.5,296.5,Cash,Completed
+101192,2026-02-05,Lokesh,Gobi Manchurian,3,170,510,50,25.5,485.5,UPI,Pending
+101193,2026-03-29,Divya,Meals,2,150,300,0,15.0,315.0,Card,Completed
+101194,2026-02-18,Pooja,Chapati,5,40,200,50,10.0,160.0,Card,Cancelled
+101195,2026-06-29,Sneha,Pizza,4,350,1400,0,70.0,1470.0,Cash,Completed
+101196,2026-01-05,Keerthi,Coffee,3,40,120,30,6.0,96.0,UPI,Completed
+101197,2026-07-29,Harish,Chapati,5,40,200,50,10.0,160.0,UPI,Completed
+101198,2026-07-01,Anitha,Veg Fried Rice,1,180,180,0,9.0,189.0,Cash,Completed
+101199,2026-06-26,Meena,Gobi Manchurian,2,170,340,0,17.0,357.0,Cash,Completed
+101200,2026-04-19,Sneha,Mutton Biryani,1,320,320,50,16.0,286.0,UPI,Pending
